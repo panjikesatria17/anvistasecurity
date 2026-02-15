@@ -1,0 +1,12 @@
+Langkah-langkah memperbaiki Font Awesome agar ikon tampil:
+
+1. Download Font Awesome 5 Free dari https://fontawesome.com/download
+2. Ekstrak file ZIP hasil download.
+3. Buka folder hasil ekstrak, lalu masuk ke folder 'webfonts'.
+4. Copy semua file di dalam folder 'webfonts' (misal: fa-solid-900.woff2, fa-solid-900.woff, fa-solid-900.ttf, fa-brands-400.woff2, dst).
+5. Paste ke folder berikut di project Anda:
+   d:/clone_an/anvista/template/plugins/fontawesome-free/webfonts/
+6. Hapus file .html yang ada di folder webfonts jika ada.
+7. Refresh halaman website Anda, ikon Font Awesome akan tampil normal.
+
+Catatan: Pastikan nama file font sesuai dengan yang ada di CSS (all.min.css).

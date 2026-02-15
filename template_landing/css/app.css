@@ -1,0 +1,284 @@
+header {
+  border-bottom: 5px solid hwb(210 9% 54%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* Pastikan header berada di atas elemen lain */
+}
+
+body {
+  padding-top: 56px; /* Sesuaikan dengan tinggi header Anda */
+}
+
+.nav-link.active {
+  font-weight: bold;
+  color: #3575dc;
+  /* Warna merah muda dari tombol outline-danger */
+  border-bottom: 2px solid #3575dc;
+  /* Garis bawah berwarna merah muda */
+}
+
+.fs-custom-small {
+  font-size: 0.9rem;
+  /* Sesuaikan ukuran sesuai kebutuhan */
+}
+
+.fs-custom-informasi {
+  font-size: 1.2rem;
+  /* Sesuaikan ukuran sesuai kebutuhan */
+}
+
+.img-container {
+  width: 50px;
+  /* Ukuran lingkaran */
+  height: 50px;
+  /* Ukuran lingkaran */
+  border-radius: 50%;
+  /* Membuat kontainer berbentuk lingkaran */
+  background-color: #f8f9fa;
+  /* Warna latar belakang terang */
+  display: flex;
+  /* Untuk memusatkan gambar */
+  align-items: center;
+  /* Memusatkan gambar secara vertikal */
+  justify-content: center;
+  /* Memusatkan gambar secara horizontal */
+  overflow: hidden;
+  /* Menyembunyikan bagian gambar yang melebihi lingkaran */
+  margin: 0 auto;
+  /* Pusatkan kontainer jika diperlukan */
+}
+
+.img-container img {
+  width: 50%;
+  /* Mengatur lebar gambar agar lebih kecil dari lingkaran */
+  height: auto;
+  /* Mempertahankan rasio aspek gambar */
+  object-fit: cover;
+  /* Memastikan gambar memenuhi kontainer tanpa terdistorsi */
+}
+
+.card-hover {
+  position: relative;
+  overflow: hidden;
+  transition:
+    outline 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  outline: 2px solid #dc3545;
+  /* Warna merah danger dari Bootstrap */
+  box-shadow: 0 0 0 2px #dc3545;
+  /* Outline tambahan untuk efek hover */
+}
+
+.card-hover .img-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-hover .img-container img {
+  transition: transform 0.3s ease;
+}
+
+.card-hover:hover .img-container img {
+  transform: scale(1.1);
+}
+
+.card-hover .img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(220, 53, 69, 0.5);
+  /* Warna merah dengan transparansi */
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  opacity: 0;
+}
+
+.card-hover:hover .img-overlay {
+  opacity: 1;
+}
+
+.text-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cctv-title {
+  position: relative;
+}
+
+.cctv-title::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  /* Jarak antara teks dan garis bawah */
+  left: 0;
+  width: 40%;
+  /* Garis bawah setengah lebar teks */
+  border-bottom: 2px solid black;
+}
+
+.btn-hover-primary {
+  position: relative;
+  transition:
+    background-color 0.3s,
+    border-color 0.3s;
+}
+
+.btn-hover-primary:hover {
+  background-color: #1e56a0;
+  /* Warna biru logo */
+  border-color: #1e56a0;
+  color: #fff;
+}
+
+.overflow-auto {
+  overflow-x: auto;
+  cursor: grab;
+}
+.overflow-auto:active {
+  cursor: grabbing;
+}
+.no-select {
+  user-select: none;
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+}
+
+#product-row-paket,
+#product-row-cctv,
+#product-row-akses-kontrol,
+#testimoni-row,
+#product-cctv-serupa,
+#brand_kamera_cctv,
+#product-akseskontrol-serupa {
+  overflow-x: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Ukuran default untuk gambar paket */
+.img-responsive-mobile-paket {
+  max-width: 100px;
+  height: auto;
+}
+
+/* Ukuran default untuk gambar informasi */
+.img-responsive-mobile {
+  max-width: 100%;
+  height: auto;
+}
+
+.equal-height-columns {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.equal-height-columns .col-md-3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.equal-height-columns .col-md-3 .d-flex {
+  flex: 1;
+}
+
+.centered-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.banner-image {
+  width: 100%;
+  height: auto; /* Default height */
+  filter: brightness(50%); /* Mengurangi kecerahan gambar */
+  border-radius: 15px; /* Sesuaikan nilai sesuai kebutuhan */
+}
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Tinggi penuh viewport */
+  overflow: hidden;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero-image.active {
+  opacity: 1;
+}
+
+.logo-img-footer {
+  max-width: 50%;
+  max-height: 50%;
+}
+
+.frame-part {
+  height: 500px; /* Sesuaikan tinggi gambar */
+  background-size: 300%; /* Membagi gambar menjadi tiga bagian */
+  background-repeat: no-repeat;
+  border-radius: 15px; /* Memberikan efek img-rounded */
+}
+
+.frame-left {
+  background-position: left;
+}
+
+.frame-center {
+  background-position: center;
+}
+
+.frame-right {
+  background-position: right;
+}
+
+.img-load {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.frame-part {
+  background-size: cover;
+  background-position: center;
+  height: 300px; /* Sesuaikan tinggi */
+  transition:
+    transform 0.5s ease-in-out,
+    opacity 0.5s ease-in-out;
+  opacity: 1;
+  transform: scale(1); /* Skala default */
+}
+
+/* Hover di desktop */
+.frame-part:hover {
+  transform: scale(1.05);
+}
+
+.fs-desktop-large {
+  font-size: 4rem; /* Ukuran font untuk desktop */
+}

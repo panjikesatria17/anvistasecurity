@@ -1,0 +1,1033 @@
+<!-- Tambahkan ini dalam <head> Anda atau dalam file CSS terpisah -->
+<style>
+    .sticky-header {
+        position: fixed;
+        top: 35px;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        /* pastikan ini lebih tinggi dari elemen lainnya */
+        background-color: white;
+        margin-bottom: 50px;
+        /* Jarak bawah sesuai kebutuhan */
+        padding-top: 10px;
+        padding-bottom: 10px;
+        /* Tambahkan padding jika perlu */
+    }
+</style>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<style>
+    .back-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #c8231b;
+        /* Warna tombol */
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 15px;
+        display: none;
+        /* Tersembunyi secara default */
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    .back-to-top:hover {
+        background-color: #bd2130;
+        /* Warna saat hover */
+    }
+</style>
+
+
+<!-- Mirrored from www.blesscctv.co.id/kamera-cctv/detail-cctv/etskzoLJUqvhbVpR by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 14 Feb 2026 05:25:38 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessindo - Detail Ranger A1</title>
+
+    <!-- Favicon Icon -->
+    <link rel="icon" href="../../storage/gambar/logo/icon.png">
+
+    <!-- Boostrap 5 -->
+    <link rel="stylesheet" href="../../template_landing/bootstrap-5.0.2/dist/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../../template/plugins/fontawesome-free/css/all.min.css">
+    
+    <link rel="stylesheet" href="../../template_landing/css/app.css">
+    <link rel="stylesheet" href="../../template_landing/css/app_mobile.css">
+
+    
+    
+</head>
+
+<body>
+
+    
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand" href="../../index.html">
+                    <img src="../../storage/gambar/logo/logo_header.png" alt="Logo" class="img-fluid d-block d-md-none"
+                        style="height: 20px;" id="logoHeaderMobile">
+                    <img src="../../storage/gambar/logo/logo_header.png" alt="Logo" class="img-fluid d-none d-md-block"
+                        style="height: 30px;" id="logoHeaderDesktop">
+                </a>
+
+                <!-- Navbar buttons -->
+                <div class="d-flex ms-auto align-items-center">
+
+                    <!-- Toggle button for mobile view -->
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <style>
+                        .custom-toggler {
+                            padding: 0.25rem 0.5rem;
+                            /* Mengurangi padding tombol */
+                            font-size: 0.875rem;
+                            /* Mengurangi ukuran font */
+                        }
+
+                        .custom-toggler .navbar-toggler-icon {
+                            width: 1rem;
+                            /* Mengurangi ukuran ikon */
+                            height: 1rem;
+                        }
+                    </style>
+
+
+                    
+                    <!-- Button visible only on mobile -->
+                    <a id="contact-button" class="btn btn-danger ms-2 d-lg-none"
+                        href="https://api.whatsapp.com/send?phone=6281517794388" target="_blank">Hubungi Kami</a>
+
+                    <script>
+                        document.getElementById('contact-button').addEventListener('click', function(event) {
+                            // Mencegah perilaku default dari tautan
+                            event.preventDefault();
+
+                            // Hilangkan cache atau tautan lain
+                            // Misalnya, jika ada elemen lain dengan class .other-link
+                            document.querySelectorAll('.other-link').forEach(link => {
+                                link.href = '#'; // Mengubah href menjadi '#'
+                            });
+
+                            // Mengalihkan ke URL yang diinginkan
+                            window.location.href = this.href;
+                        });
+                    </script>
+
+                </div>
+
+                <!-- Navbar links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item me-3"> <!-- Menambahkan jarak dengan kelas me-3 -->
+                            <a class="nav-link "
+                                href="../../beranda.html">Beranda</a>
+                        </li>
+
+                        <li class="nav-item dropdown me-3"> <!-- Menggunakan dropdown untuk sub menu -->
+                            <a class="nav-link dropdown-toggle active"
+                                href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Kamera CCTV
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-auto-width" aria-labelledby="navbarDropdown">
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="../../kamera-cctv.html#hikvision"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'hikvision'; location.reload(); }">
+                                            Hikvision
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="../../kamera-cctv.html#dahua"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'dahua'; location.reload(); }">
+                                            Dahua
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="../../kamera-cctv.html#hilook"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'hilook'; location.reload(); }">
+                                            HiLook
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="../../kamera-cctv.html#ezviz"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'ezviz'; location.reload(); }">
+                                            Ezviz
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="../../kamera-cctv.html#imou"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'imou'; location.reload(); }">
+                                            Imou
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="../../kamera-cctv.html#unv"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'unv'; location.reload(); }">
+                                            UNV
+                                        </a>
+                                    </li>
+                                                            </ul>
+
+                            <style>
+                                @media (max-width: 768px) {
+                                    .dropdown-menu-auto-width {
+                                        width: auto !important;
+                                        /* Atur lebar dropdown sesuai konten */
+                                        min-width: 0;
+                                        /* Pastikan lebar minimum 0 */
+                                        padding: 0.25rem 0.5rem;
+                                        /* Kurangi padding untuk memperkecil ukuran */
+                                    }
+
+                                    .dropdown-menu-auto-width .dropdown-item {
+                                        padding: 0.25rem 0.5rem;
+                                        /* Kurangi padding item dropdown */
+                                    }
+                                }
+                            </style>
+
+                        </li>
+
+
+                        <li class="nav-item me-3"> <!-- Menambahkan jarak dengan kelas me-3 -->
+                            <a class="nav-link "
+                                href="../../akses-kontrol.html">Akses Kontrol</a>
+                        </li>
+                        <li class="nav-item me-3"> <!-- Menambahkan jarak dengan kelas me-3 -->
+                            <a class="nav-link "
+                                href="../../tentang-kami.html">Tentang Kami</a>
+                        </li>
+                    </ul>
+
+
+                </div>
+
+                <!-- Button visible only on larger screens -->
+                <div class="d-none d-lg-flex ms-2">
+
+                    <a class="btn btn-danger" href="https://api.whatsapp.com/send?phone=6281517794388"
+                        target="_blank">Hubungi Kami</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<!-- Tombol Back Section -->
+<div class="container mt-4 sticky-header">
+    <div class="d-flex align-items-center justify-content-between">
+        <!-- Tombol Kembali -->
+        <a href="../../kamera-cctv.html#imou" class="btn btn-light me-3">
+            <i class="fas fa-arrow-left text-danger"></i> <!-- Anda bisa menggunakan ikon dari Font Awesome -->
+        </a>
+        <!-- Nama CCTV -->
+        <h2 class="mb-0">Ranger A1</h2>
+        <!-- Logo Brand -->
+        <img src="../../storage/gambar/landing/brand/imou.png" alt="Logo Brand"
+            class="ms-auto img-fluid" style="width: 15%;">
+    </div>
+</div>
+
+<!-- Produk Section -->
+<div class="container mb-5" style="margin-top: 70px;">
+    <div class="row">
+
+        <style>
+            #mainImage {
+                transition: opacity 0.5s ease;
+                /* Transisi opacity */
+            }
+
+            .fade-out {
+                opacity: 0;
+                /* Sembunyikan gambar dengan opacity */
+            }
+
+            .rounded {
+                border-radius: 50%;
+                /* Atur radius sesuai kebutuhan */
+            }
+
+            .equal-height {
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+                /* Membuat kolom memiliki tinggi yang sama */
+            }
+        </style>
+
+        <!-- Gambar CCTV -->
+        <div class="col-12 col-md-5 mt-3 d-flex flex-column align-items-stretch"> <!-- Tambahkan align-items-stretch -->
+            <!-- Gambar Utama -->
+            <div
+                class="d-flex flex-column p-3 bg-white border rounded h-100 shadow-sm flex-grow-1 justify-content-center">
+                <a href="etskzoLJUqvhbVpR.html"
+                    class="d-flex justify-content-center">
+                    <img id="mainImage" src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_ranger-al-series_df6b1419874ab02740ae.png"
+                        alt="Ranger A1" class="img-fluid" style="max-width: 200px; max-height: 200px;">
+                </a>
+            </div>
+
+            <!-- Kolom untuk dua gambar tambahan -->
+            <div class="row mt-3 mb-3 flex-grow-1"> <!-- Row untuk gambar tambahan -->
+                <div class="col-6"> <!-- Kolom pertama -->
+                    <div
+                        class="equal-height d-flex flex-column p-3 bg-white border rounded shadow-sm h-100 justify-content-center">
+                        <div class="d-flex justify-content-center">
+                            <img id="gambar_1_cctv"
+                                src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_ranger-al-series_df6b1419874ab02740ae.png"
+                                alt="Gambar 2" class="img-fluid" style="max-width: 100px; max-height: 180px;"
+                                onclick="changeMainImage(this.src)">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6"> <!-- Kolom kedua -->
+                    <div
+                        class="equal-height d-flex flex-column p-3 bg-white border rounded shadow-sm h-100 justify-content-center">
+                        <div class="d-flex justify-content-center">
+                            <img id="gambar_2_cctv"
+                                src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_2_imou_ranger-a1-3mp_9b2759420ba964c45f7e.html"
+                                alt="Gambar 3" class="img-fluid" style="max-width: 100px; max-height: 180px;"
+                                onclick="changeMainImage(this.src)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Informasi CCTV -->
+        <div class="col-12 col-md-7 mt-3 d-flex flex-column align-items-stretch pb-3">
+
+            <div class="bg-white p-3 border rounded shadow-sm h-100">
+
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-start">
+                    <div class="d-flex flex-column align-items-start mb-3 mb-md-0 text-start">
+                        <span class="badge rounded-pill bg-light text-dark border border-dark mb-2 px-3 py-1 fs-6">
+                            USB Type-C
+                        </span>
+                        <h1 class="fw-bold mb-0" id="nama_cctv">Ranger A1</h1>
+                    </div>
+
+                    <!-- Pilihan MP jika ada banyak pilihan megapiksel -->
+                                            <div class="mt-md-0">
+                            <ul class="list-inline mb-0">
+                                                                    <li class="list-inline-item">
+                                        <button id="mp_etskzoLJUqvhbVpR"
+                                            class="btn btn-sm btn-light text-dark text-decoration-none"
+                                            onclick="loadCCTVData('3MP', 'etskzoLJUqvhbVpR'); return false;">
+                                            3MP
+                                        </button>
+                                    </li>
+                                                                    <li class="list-inline-item">
+                                        <button id="mp_SddaCoaVhKtnQWeEFWr"
+                                            class="btn btn-sm btn-light text-dark text-decoration-none"
+                                            onclick="loadCCTVData('5MP', 'SddaCoaVhKtnQWeEFWr'); return false;">
+                                            5MP
+                                        </button>
+                                    </li>
+                                                            </ul>
+                        </div>
+
+                        <script>
+                            // Panggil fungsi loadCCTVData untuk tombol pertama atau tombol 2MP
+                            document.addEventListener('DOMContentLoaded', function() {
+                                // Ambil item pertama dari pilihanMP
+                                const defaultItem = {"id_unik":"etskzoLJUqvhbVpR","megapiksel_cctv":"3MP"};
+                                loadCCTVData(defaultItem.megapiksel_cctv, defaultItem.id_unik);
+                            });
+                        </script>
+                                    </div>
+
+                <p id="deskripsi_2_cctv" class="mt-2">Smart Wifi Pan &amp; Tilt Indoor Camera</p>
+
+                <hr>
+                <p class="fw-bold">Spesifikasi</p>
+
+                <div class="row">
+                                            <div class="col-4 col-md-4">
+                            <ul>
+                                                                    <li id="s1" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        3MP 2K Resolution</li>
+                                                                    <li id="s2" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Panoramic 360° View</li>
+                                                                    <li id="s3" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Privacy Mode</li>
+                                                                    <li id="s4" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Infrared Night Vision</li>
+                                                            </ul>
+                        </div>
+                        <div class="col-4 col-md-4">
+                            <ul>
+                                                                    <li id="s5" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Smart Tracking</li>
+                                                                    <li id="s6" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Two-Way Audio</li>
+                                                                    <li id="s7" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Human Detection</li>
+                                                                    <li id="s8" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Supports MicroSD Card (Up to 256 GB)</li>
+                                                            </ul>
+                        </div>
+                        <div class="col-4 col-md-4">
+                            <ul>
+                                                                                                            <li id="s9" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                            LAN Port</li>
+                                                                                                                                                <li id="s10" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                            Built-in Siren</li>
+                                                                                                                                                <li id="s11" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                            Abnormal Sound Alarm</li>
+                                                                                                                                                <li id="s12" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                            ONFIV</li>
+                                                                                                </ul>
+                        </div>
+                                    </div>
+
+                <hr>
+                <p class="fw-bold">Sudah Termasuk</p>
+
+                <div class="row">
+                    <div class="col-6 col-md-6">
+                        <ul>
+                                                                                                <li id="t1" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        1 Kamera Ranger A1 3MP
+                                    </li>
+                                                                                                                                <li id="t2" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Kabel Power 5m
+                                    </li>
+                                                                                                                                <li id="t3" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Terminal 1 Lubang, 1 Unit
+                                    </li>
+                                                                                                                                <li id="t4" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Steker 1 Unit
+                                    </li>
+                                                                                    </ul>
+                    </div>
+                    <div class="col-6 col-md-6">
+                        <ul>
+                                                                                                <li id="t5" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Memory Card 32GB
+                                    </li>
+                                                                                                                                <li id="t6" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Training Cloud
+                                    </li>
+                                                                                                                                <li id="t7" class="mb-2 fs-custom-small fs-mobile-smaller">
+                                        Jasa Pasang &amp; Konfigurasi
+                                    </li>
+                                                                                    </ul>
+                    </div>
+                </div>
+
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <p>Harga/Unit:</p>
+                        <h3 class="fw-bold" id="harga_cctv">IDR. 1.329.000</h3>
+                    </div>
+
+                    
+                    <a onclick="buatPesanWhatsApp()" target="_blank" class="btn btn-lg btn-danger">Order Sekarang</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- Produk Serupa Section -->
+<section class="py-3">
+    <div class="container">
+
+        <!-- Judul dan Tombol Produk Lainnya -->
+        <div class="row">
+            <div class="col-12 col-md-6 text-left">
+                <h2 class="mb-4 fw-bold">Produk Serupa</h2>
+            </div>
+            <div class="col-12 col-md-6 d-flex align-items-center justify-content-end">
+                <a class="btn btn-sm btn-light fw-bold mb-2 btn-hover-danger"
+                    href="../../kamera-cctv.html#imou">Produk
+                    Lainnya</a>
+            </div>
+        </div>
+
+        <!-- Daftar Produk Serupa -->
+        <div class="row flex-nowrap overflow-auto" id="product-cctv-serupa">
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="dNnnDyuDogbMu.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_s21fa-poe_ade81f6b91587f731fc4.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">S21FA PoE</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.569.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            2MP 1080P 2MP Pan &amp; Tilt Outdoor PoE Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="dNnnDyuDogbMu.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="etskzoLJUqvhbVpR.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_ranger-al-series_df6b1419874ab02740ae.png"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Ranger A1</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.329.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            3MP 2K Smart Wifi Pan &amp; Tilt Indoor Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="etskzoLJUqvhbVpR.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="GzRPVtWSDMCtZx.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_cruiser-dual_8faf6dcf2996da21a432.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Cruiser Dual</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 2.319.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            5MP 3K Smart Home Outdoor Wifi Dual Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="GzRPVtWSDMCtZx.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="dGCHDxMJHnrxkOifpA.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_cruiser-2_77e7adf0c0958663f55c.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Cruiser 2</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.759.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            3MP 3K Smart Home Pan &amp; Tilt Indoor Wifi Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="dGCHDxMJHnrxkOifpA.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="xajvndFlRSEhplhip.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_cruiser-4g_597ee7ab6950bb3c0532.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Cruiser 4G</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 2.089.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            2MP 1080P Your Cruiser is 4G Now
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="xajvndFlRSEhplhip.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="ahOpjPFgWSWCgcNTZ.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_bullet-2e-5mp_b91e1df5c0568224114a.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Bullet 2E 5MP</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.519.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            5MP 3K Colorful world, even at night
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="ahOpjPFgWSWCgcNTZ.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="LUWRDOBXgEMDUNh.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_rex-2d_ade22686efd2f5c3f358.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">REX 2D</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.499.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            3MP 3K Smart Home Indoor Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="LUWRDOBXgEMDUNh.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <a href="RiHCHpGRIuWwaXQFy.html"
+                            class="d-flex justify-content-center mt-5 mb-5" style="height: 150px;">
+                            <img src="../../storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_cue-2e_423db74f0184b8ee8ccc.html"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-width: 100%; max-height: 100%;">
+                        </a>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Cue 2E</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.249.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto"
+                            style="min-height: 50px;">
+                            2MP 1080P Smart Home Indoor Wifi Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="RiHCHpGRIuWwaXQFy.html"
+                                class="btn btn-sm btn-light text-start btn-hover-danger">Lihat Detail</a>
+                            <img src="../../storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                    </div>
+
+    </div>
+</section>
+
+<!-- Informasi Section -->
+<section class="py-3 mb-3">
+    <div class="container">
+
+        <!-- Judul Section -->
+        <div class="row">
+            <div class="col-12 text-start">
+                <h2 class="mb-4 fw-bold">Syarat dan Ketentuan</h2>
+            </div>
+        </div>
+
+        <!-- Daftar Syarat dan Ketentuan -->
+        <div class="row">
+            <div class="col-md-6">
+                <ul>
+                    <li class="mb-3">
+                        <h6>Survei lokasi & demo produk gratis jika diperlukan.</h6>
+                    </li>
+                    <li class="mb-3">
+                        <h6>Harga belum termasuk monitor/TV.</h6>
+                    </li>
+                    <li class="mb-3">
+                        <h6>Garansi DVR & Kamera 2 Tahun, HDD 1 Tahun, garansi instalasi 1 bulan.</h6>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <ul>
+                    <li class="mb-3">
+                        <h6>Kekurangan kabel Coaxial akan dikenakan biaya Rp. 5.000 / Meter</h6>
+                    </li>
+                    <li class="mb-3">
+                        <h6>Kekurangan kabel UTP akan dikenakan biaya sebesar Rp. 7.000,-/m.</h6>
+                    </li>
+                    <li class="mb-3">
+                        <h6>Harga belum termasuk pipa conduit.</h6>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    // Fungsi untuk mengganti gambar utama dengan efek fade-out
+    function changeMainImage(src) {
+        const mainImage = document.getElementById('mainImage');
+
+        // Tambahkan kelas fade-out untuk transisi
+        mainImage.classList.add('fade-out');
+
+        // Tunggu hingga transisi selesai sebelum mengganti gambar
+        setTimeout(() => {
+            mainImage.src = src; // Ganti sumber gambar
+            mainImage.classList.remove('fade-out'); // Hapus kelas fade-out
+        }, 500); // Durasi harus sesuai dengan transisi di CSS
+    }
+
+    // Fungsi untuk memformat angka ke format mata uang IDR
+    function formatIDR(angka) {
+        return 'IDR. ' + angka.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+
+    let currentActive = null; // Simpan elemen aktif saat ini
+
+    // Mengambil nomor telepon dari variabel PHP
+    const nomorTujuan = "6281517794388";
+
+    // Definisikan objek cctv
+    const cctv = {"id_cctv":20,"id_unik":"etskzoLJUqvhbVpR","brand_cctv":7,"nama_cctv":"Ranger A1","harga_cctv":"1329000","megapiksel_cctv":"3MP","resolusi_cctv":"2K","tipecharger_cctv":"USB Type-C","deskripsi_1_cctv":"Smart Wifi Pan \u0026 Tilt Indoor Camera","deskripsi_2_cctv":"Smart Wifi Pan \u0026 Tilt Indoor Camera","gambar_1_cctv":"Gambar_1_imou_ranger-al-series_df6b1419874ab02740ae.png","gambar_2_cctv":"Gambar_2_imou_ranger-a1-3mp_9b2759420ba964c45f7e.png","landing":"active","brandcctv":{"id_brand_cctv":7,"nama_brand_cctv":"Imou","gambar_brand_cctv":"imou.png","status":"satuan"}}; // Pastikan $cctv sudah ada di PHP
+
+    let megapikselTerpilih = "3MP"; // default megapiksel
+
+    // Fungsi untuk memuat data CCTV berdasarkan megapiksel yang dipilih
+    function loadCCTVData(mp, id_unik) {
+        const url = `/kamera-cctv/detail-cctv/data/${id_unik}?mp=${mp}`;
+
+        megapikselTerpilih = mp;
+
+        // Ambil data dari server
+        fetch(url)
+            .then(response => {
+                // Cek apakah respon jaringan baik
+                if (!response.ok) {
+                    return response.json().then(err => {
+                        throw new Error(err.message || 'Respon jaringan tidak baik');
+                    });
+                }
+                return response.json();
+            })
+            .then(data => {
+                // Debugging: mencetak data yang diterima
+                console.log(data);
+
+                // Perbarui Data
+                document.querySelector('#mainImage').setAttribute('src',
+                    '/storage/gambar/kamera-cctv/foto_produk_cctv/' + data.cctv.gambar_1_cctv
+                ); // Mengganti gambar utama
+                document.querySelector('#gambar_1_cctv').setAttribute('src',
+                    '/storage/gambar/kamera-cctv/foto_produk_cctv/' + data.cctv.gambar_1_cctv); // Gambar 1
+                document.querySelector('#gambar_2_cctv').setAttribute('src',
+                    '/storage/gambar/kamera-cctv/foto_produk_cctv/' + data.cctv.gambar_2_cctv); // Gambar 2
+                document.querySelector('#nama_cctv').textContent = data.cctv.nama_cctv; // Nama CCTV
+                document.querySelector('#deskripsi_2_cctv').textContent = data.cctv
+                    .deskripsi_2_cctv; // Deskripsi CCTV
+                document.querySelector('#harga_cctv').textContent = formatIDR(data.cctv
+                    .harga_cctv); // Harga CCTV dalam format IDR
+
+                // Perbarui spesifikasi
+                for (let i = 1; i <= 12; i++) {
+                    const spekValue = data.spek[`s${i}`]; // Ambil spesifikasi
+                    const spekElement = document.querySelector(`#s${i}`); // Dapatkan elemen spesifikasi
+                    if (spekElement) {
+                        spekElement.textContent = spekValue || ''; // Perbarui konten teks
+                    }
+                }
+
+                // Perbarui termasuk
+                for (let i = 1; i <= 7; i++) {
+                    const termasukValue = data.termasuk[`t${i}`]; // Ambil termasuk
+                    const termasukElement = document.querySelector(`#t${i}`); // Dapatkan elemen termasuk
+                    if (termasukElement) {
+                        termasukElement.textContent = termasukValue || ''; // Perbarui konten teks
+                    }
+                }
+
+                // Perbarui gaya tombol aktif
+                updateActiveButton(id_unik);
+            })
+            .catch(error => console.error('Error:', error)); // Tangani kesalahan
+    }
+
+    // Fungsi untuk memperbarui gaya tombol aktif
+    function updateActiveButton(id_unik) {
+        if (currentActive) {
+            // Hapus kelas aktif dari elemen sebelumnya
+            currentActive.classList.remove('bg-danger', 'text-white');
+            currentActive.classList.add('bg-light', 'text-dark');
+        }
+
+        // Set elemen aktif yang baru
+        currentActive = document.getElementById(`mp_${id_unik}`);
+        currentActive.classList.remove('bg-light', 'text-dark');
+        currentActive.classList.add('bg-danger', 'text-white');
+    }
+
+    function buatPesanWhatsApp() {
+        const pesan =
+            `Halo Bless CCTV saya mau pesan ${cctv.brandcctv.nama_brand_cctv} ${cctv.nama_cctv} ${megapikselTerpilih}`;
+        const urlWhatsApp = `https://wa.me/${nomorTujuan}?text=${encodeURIComponent(pesan)}`;
+        window.open(urlWhatsApp, '_blank'); // Buka WhatsApp
+    }
+</script>
+
+<!-- Banner Footer Section -->
+<section class="py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 position-relative">
+                <!-- Gambar Banner -->
+                <img src="../../storage/gambar/landing/banner-footer.png" alt="Banner" class="img-fluid banner-image">
+
+                <!-- Overlay -->
+                <div class="overlay"></div>
+
+                <!-- Teks di atas gambar -->
+                <div
+                    class="position-absolute top-50 start-50 translate-middle text-center text-white px-1 py-md-3 centered-content">
+                    <h3 class="fs-mobile-bannertitle">Rekomendasi Sistem Keamanan Sesuai Kebutuhan Anda</h3>
+                    <!-- Teks tambahan di bawah keterangan -->
+                    <p class="mt-2 fs-mobile-bannerket px-10">Percayakan instalasi sekuriti sistem kepada kami, dan kami
+                        akan memastikan bahwa lingkungan Anda aman dan terlindungi dengan teknologi terbaru dan paling
+                        mutakhir.</p>
+                    <!-- Tombol Hubungi Kami -->
+
+                    
+                    <a href="https://wa.me/6281517794388"
+                        class="fs-mobile-bannerket btn btn-sm btn-danger mt-2 mt-md-3">Hubungi
+                        Kami</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Footer Desktop -->
+<footer class="bg-light text-dark mt-5 d-none d-md-block">
+    <div class="container">
+        <hr class="my-4">
+
+        <div class="row text-center text-md-start">
+            <!-- Logo -->
+            <div class="col-md-5 col-4 mb-3 d-flex justify-content-center justify-content-md-start"
+                style="padding-right: 0;">
+                <img src="../../storage/gambar/logo/logo_footer.html" alt="Logo" class="logo-img-footer"
+                    style="width: 100%; height: 30px;">
+            </div>
+
+            <!-- Alamat -->
+            <div class="col-md-3 col-3 mb-3 text-md-start justify-content-center text-start"
+                style="margin-left: -15%; margin-right: 5%;">
+                <p class="fw-bold">Head Office 5 Cabang di Jabodetabek</p>
+                <p>Ruko Neo Fiera Blok NF/C-19, Pd. Kacang Bar., Kec. Pd. Aren, Kota Tangerang Selatan, Banten 15224</p>
+            </div>
+
+            <!-- Menu -->
+            <div class="col-md-3 col-3 mb-3 d-flex justify-content-center text-start" style="">
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="../../beranda.html" class="text-dark text-decoration-none">Beranda</a></li>
+                    <li class="mb-2"><a href="../../kamera-cctv.html" class="text-dark text-decoration-none">Kamera
+                            CCTV</a></li>
+                    <li class="mb-2"><a href="../../akses-kontrol.html" class="text-dark text-decoration-none">Akses
+                            Kontrol</a></li>
+                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Kontak</a></li>
+                    <li><a href="tentang-kami.html" class="text-dark text-decoration-none">Tentang Kami</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Sosial Media -->
+            <div class="col-md-2 col-3 mb-3 d-flex justify-content-center text-start">
+                <ul class="list-unstyled">
+
+                    <li class="mb-2">
+                        <a href="https://instagram.com/blessindocahayateknologi" class="text-dark text-decoration-none"
+                            target="_blank" rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="mailto:Blesscctvjakarta@gmail.com" class="text-dark text-decoration-none" target="_blank"
+                            rel="noopener noreferrer">
+                            Blesscctvjakarta@gmail.com
+                        </a>
+                    </li>
+
+                    
+                    <li>
+                        <a href="https://wa.me/081517794388" class="text-dark text-decoration-none"
+                            target="_blank">
+                            +62 81517794388
+                        </a>
+                    </li>
+
+                    <button class="back-to-top" id="backToTop">↑</button>
+
+                </ul>
+            </div>
+
+        </div>
+
+        <p class="py-3 text-center text-muted fs-custom-small">&copy; 2024 Blessindo.
+            All rights reserved. Niagahoster</p>
+    </div>
+</footer>
+
+<!-- Footer Mobile -->
+<footer class="bg-light text-dark mt-3 d-md-none d-block">
+    <div class="container">
+
+        <!-- Baris Logo, Alamat, Media Sosial -->
+        <div class="row text-center text-md-start pt-3">
+            <!-- Logo -->
+            <div class="col-3 d-flex justify-content-center mb-3">
+                <img src="../../storage/gambar/logo/logo_footer.html" alt="Logo" class="logo-img-footer fs-mobile-smaller"
+                    style="max-width: 100%; height: 25%;">
+            </div>
+
+            <!-- Alamat -->
+            <div class="col-5 justify-content-center text-start fs-mobile-smaller">
+                <p class="fw-bold fs-mobile-very-smaller">Head Office 5 Cabang di Jabodetabek</p>
+                <p class="fs-mobile-very-smaller">Ruko Neo Fiera Blok NF/C-19, Pd. Kacang Bar., Kec. Pd. Aren, Kota Tangerang Selatan, Banten 15224</p>
+            </div>
+
+            <!-- Media Sosial Vertikal -->
+            <div class="col-4 d-flex flex-column align-items-start fs-mobile-very-smaller text-start">
+                <ul class="list-unstyled p-0 m-0">
+
+                    <li class="mb-2">
+                        <a href="https://instagram.com/blessindocahayateknologi" class="text-dark text-decoration-none"
+                            target="_blank" rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="mailto:Blesscctvjakarta@gmail.com" class="text-dark text-decoration-none" target="_blank"
+                            rel="noopener noreferrer">
+                            Blesscctvjakarta@gmail.com
+                        </a>
+                    </li>
+
+                    
+                    <li>
+                        <a href="https://wa.me/6281517794388" class="text-dark text-decoration-none"
+                            target="_blank">
+                            +6281517794388
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+
+        <p class="py-3 text-center text-muted fs-mobile-smaller">&copy; 2024 Blessindo. All rights reserved. Niagahoster
+        </p>
+
+        <button class="back-to-top" id="backToTop">↑</button>
+
+    </div>
+</footer>
+
+</body>
+
+<!-- Bootstrap 5 -->
+<script src="../../template_landing/bootstrap-5.0.2/dist/js/bootstrap.bundle.min.html"></script>
+<!-- APP JS -->
+<script src="../../template_landing/js/app.html"></script>
+
+<script>
+    // Tampilkan tombol saat scroll ke bawah
+    window.onscroll = function() {
+        const button = document.getElementById('backToTop');
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            button.style.display = "block";
+        } else {
+            button.style.display = "none";
+        }
+    };
+
+    // Fungsi untuk kembali ke atas
+    document.getElementById('backToTop').onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    };
+</script>
+
+
+<!-- Mirrored from www.blesscctv.co.id/kamera-cctv/detail-cctv/etskzoLJUqvhbVpR by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 14 Feb 2026 05:25:42 GMT -->
+</html>

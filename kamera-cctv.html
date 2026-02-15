@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+  <style>
+    .back-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #c8231b;
+      /* Warna tombol */
+      color: white;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 15px;
+      display: none;
+      /* Tersembunyi secara default */
+      cursor: pointer;
+      z-index: 1000;
+    }
+
+    .back-to-top:hover {
+      background-color: #bd2130;
+      /* Warna saat hover */
+    }
+  </style>
+  <head>
+    <style>
+      .testimonial-stars .fa-star {
+        color: #2196f3 !important;
+        font-size: 1.7rem;
+        margin-right: 2px;
+      }
+      .testimonial-rating-number {
+        color: #2196f3 !important;
+        font-size: 1.3rem;
+        font-weight: bold;
+        margin-left: 8px;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blessindo - Kamera CCTV</title>
+
+    <!-- Favicon Icon -->
+    <link rel="icon" href="storage/gambar/logo/icon.png" />
+
+    <!-- Boostrap 5 -->
+    <link
+      rel="stylesheet"
+      href="template_landing/bootstrap-5.0.2/dist/css/bootstrap.css"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="template/plugins/fontawesome-free/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="template_landing/css/app.css" />
+    <link rel="stylesheet" href="template_landing/css/app_mobile.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <!-- Logo -->
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="storage/gambar/logo/logo_header.png"
+              alt="Logo"
+              class="img-fluid d-block d-md-none"
+              style="height: 20px"
+              id="logoHeaderMobile"
+            />
+            <img
+              src="storage/gambar/logo/logo_header.png"
+              alt="Logo"
+              class="img-fluid d-none d-md-block"
+              style="height: 30px"
+              id="logoHeaderDesktop"
+            />
+          </a>
+
+          <!-- Navbar buttons -->
+          <div class="d-flex ms-auto align-items-center">
+            <!-- Toggle button for mobile view -->
+            <button
+              class="navbar-toggler custom-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <style>
+              .custom-toggler {
+                padding: 0.25rem 0.5rem;
+                /* Mengurangi padding tombol */
+                font-size: 0.875rem;
+                /* Mengurangi ukuran font */
+              }
+
+              .custom-toggler .navbar-toggler-icon {
+                width: 1rem;
+                /* Mengurangi ukuran ikon */
+                height: 1rem;
+              }
+            </style>
+
+            <!-- Button visible only on mobile -->
+            <a
+              id="contact-button"
+              class="btn btn-primary ms-2 d-lg-none"
+              href="https://api.whatsapp.com/send?phone=6281517794388"
+              target="_blank"
+              >Hubungi Kami</a
+            >
+
+            <script>
+              document
+                .getElementById("contact-button")
+                .addEventListener("click", function (event) {
+                  // Mencegah perilaku default dari tautan
+                  event.preventDefault();
+
+                  // Hilangkan cache atau tautan lain
+                  // Misalnya, jika ada elemen lain dengan class .other-link
+                  document.querySelectorAll(".other-link").forEach((link) => {
+                    link.href = "#"; // Mengubah href menjadi '#'
+                  });
+
+                  // Mengalihkan ke URL yang diinginkan
+                  window.location.href = this.href;
+                });
+            </script>
+          </div>
+
+          <!-- Navbar links -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item me-3">
+                <!-- Menambahkan jarak dengan kelas me-3 -->
+                <a class="nav-link" href="index.html">Beranda</a>
+              </li>
+
+              <li class="nav-item dropdown me-3">
+                <!-- Menggunakan dropdown untuk sub menu -->
+                <a
+                  class="nav-link active dropdown-toggle"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Kamera CCTV
+                </a>
+                <ul
+                  class="dropdown-menu dropdown-menu-auto-width"
+                  aria-labelledby="navbarDropdown"
+                >
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="kamera-cctv/produk/hikvision.html"
+                      onclick="
+                        if (window.location.pathname === '/kamera-cctv') {
+                          window.location.hash = 'hikvision';
+                          location.reload();
+                        }
+                      "
+                    >
+                      Hikvision
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="kamera-cctv/produk/dahua.html"
+                      onclick="
+                        if (window.location.pathname === '/kamera-cctv') {
+                          window.location.hash = 'dahua';
+                          location.reload();
+                        }
+                      "
+                    >
+                      Dahua
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="kamera-cctv/produk/hilook.html"
+                      onclick="
+                        if (window.location.pathname === '/kamera-cctv') {
+                          window.location.hash = 'hilook';
+                          location.reload();
+                        }
+                      "
+                    >
+                      HiLook
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="kamera-cctv/produk/ezviz.html"
+                      onclick="
+                        if (window.location.pathname === '/kamera-cctv') {
+                          window.location.hash = 'ezviz';
+                          location.reload();
+                        }
+                      "
+                    >
+                      Ezviz
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="kamera-cctv/produk/imou.html"
+                      onclick="
+                        if (window.location.pathname === '/kamera-cctv') {
+                          window.location.hash = 'imou';
+                          location.reload();
+                        }
+                      "
+                    >
+                      Imou
+                    </a>
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="kamera-cctv/produk/unv.html"
+                      onclick="
+                        if (window.location.pathname === '/kamera-cctv') {
+                          window.location.hash = 'unv';
+                          location.reload();
+                        }
+                      "
+                    >
+                      UNV
+                    </a>
+                  </li>
+                </ul>
+
+                <style>
+                  @media (max-width: 768px) {
+                    .dropdown-menu-auto-width {
+                      width: auto !important;
+                      /* Atur lebar dropdown sesuai konten */
+                      min-width: 0;
+                      /* Pastikan lebar minimum 0 */
+                      padding: 0.25rem 0.5rem;
+                      /* Kurangi padding untuk memperkecil ukuran */
+                    }
+
+                    .dropdown-menu-auto-width .dropdown-item {
+                      padding: 0.25rem 0.5rem;
+                      /* Kurangi padding item dropdown */
+                    }
+                  }
+                </style>
+              </li>
+
+              <li class="nav-item me-3">
+                <!-- Menambahkan jarak dengan kelas me-3 -->
+                <a class="nav-link" href="akses-kontrol.html">Akses Kontrol</a>
+              </li>
+              <li class="nav-item me-3">
+                <!-- Menambahkan jarak dengan kelas me-3 -->
+                <a class="nav-link" href="tentang-kami.html">Tentang Kami</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Button visible only on larger screens -->
+          <div class="d-none d-lg-flex ms-2">
+            <a
+              class="btn btn-primary"
+              href="https://api.whatsapp.com/send?phone=6281517794388"
+              target="_blank"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Banner Section -->
+    <div class="hero-slider row g-0">
+      <img
+        id="hero-banner"
+        src="storage/gambar/kamera-cctv/banner/banner_hikvision.html"
+        alt="Hero Image"
+        class="hero-image img-fluid"
+      />
+    </div>
+
+    <section id="brand-section">
+      <div class="container">
+        <div class="row flex-nowrap overflow-auto" id="brand_kamera_cctv">
+          <div
+            href="#"
+            class="no-select col-2 col-sm-2 col-md-2 col-lg-2 d-flex justify-content-center align-items-center rounded brand-link active"
+            id="brand-1"
+            data-bg="bg-danger"
+            data-id="1"
+            onclick="
+              changeBrandSelection(1, 'Hikvision', 'bg-danger');
+              return false;
+            "
+          >
+            <img
+              src="storage/gambar/kamera-cctv/brand/Hikvision.html"
+              alt="Gambar Hikvision"
+              class="img-fluid mx-2 brand-img user-select-none"
+              id="brand-img-1"
+            />
+          </div>
+          <div
+            href="#"
+            class="no-select col-2 col-sm-2 col-md-2 col-lg-2 d-flex justify-content-center align-items-center rounded brand-link"
+            id="brand-2"
+            data-bg="bg-primary"
+            data-id="2"
+            onclick="
+              changeBrandSelection(2, 'Dahua', 'bg-primary');
+              return false;
+            "
+          >
+            <img
+              src="storage/gambar/kamera-cctv/brand/Dahua.html"
+              alt="Gambar Dahua"
+              class="img-fluid mx-2 brand-img user-select-none"
+              id="brand-img-2"
+            />
+          </div>
+          <div
+            href="#"
+            class="no-select col-2 col-sm-2 col-md-2 col-lg-2 d-flex justify-content-center align-items-center rounded brand-link"
+            id="brand-3"
+            data-bg="bg-primary"
+            data-id="3"
+            onclick="
+              changeBrandSelection(3, 'Hilook', 'bg-primary');
+              return false;
+            "
+          >
+            <img
+              src="storage/gambar/kamera-cctv/brand/Hilook.html"
+              alt="Gambar Hilook"
+              class="img-fluid mx-2 brand-img user-select-none"
+              id="brand-img-3"
+            />
+          </div>
+          <div
+            href="#"
+            class="no-select col-2 col-sm-2 col-md-2 col-lg-2 d-flex justify-content-center align-items-center rounded brand-link"
+            id="brand-6"
+            data-bg="bg-light"
+            data-id="6"
+            onclick="
+              changeBrandSelection(6, 'Ezviz', 'bg-light');
+              return false;
+            "
+          >
+            <img
+              src="storage/gambar/kamera-cctv/brand/Ezviz.html"
+              alt="Gambar Ezviz"
+              class="img-fluid mx-2 brand-img user-select-none"
+              id="brand-img-6"
+            />
+          </div>
+          <div
+            href="#"
+            class="no-select col-2 col-sm-2 col-md-2 col-lg-2 d-flex justify-content-center align-items-center rounded brand-link"
+            id="brand-7"
+            data-bg="bg-warning"
+            data-id="7"
+            onclick="
+              changeBrandSelection(7, 'Imou', 'bg-warning');
+              return false;
+            "
+          >
+            <img
+              src="storage/gambar/kamera-cctv/brand/Imou.html"
+              alt="Gambar Imou"
+              class="img-fluid mx-2 brand-img user-select-none"
+              id="brand-img-7"
+            />
+          </div>
+          <div
+            href="#"
+            class="no-select col-2 col-sm-2 col-md-2 col-lg-2 d-flex justify-content-center align-items-center rounded brand-link"
+            id="brand-4"
+            data-bg="bg-info"
+            data-id="4"
+            onclick="
+              changeBrandSelection(4, 'Unv', 'bg-info');
+              return false;
+            "
+          >
+            <img
+              src="storage/gambar/kamera-cctv/brand/Unv.html"
+              alt="Gambar Unv"
+              class="img-fluid mx-2 brand-img user-select-none"
+              id="brand-img-4"
+            />
+          </div>
+        </div>
+
+        <div
+          class="text-dark-blink fw-bold fs-custom-small fs-mobile-very-smaller mt-2"
+        >
+          *Pilih Brand untuk mengganti pilihan Kamera CCTV
+        </div>
+
+        <style>
+          .text-dark-blink {
+            animation: blink-red 1s infinite;
+          }
+
+          @keyframes blink-red {
+            0%,
+            50% {
+              color: black;
+              /* Warna awal (teks gelap) */
+            }
+
+            50%,
+            100% {
+              color: red;
+              /* Warna teks berubah menjadi merah */
+            }
+          }
+        </style>
+      </div>
+    </section>
+
+    <style>
+      #brand-section {
+        position: sticky;
+        top: 60px;
+        /* Sesuaikan nilai ini agar sesuai dengan tinggi header Anda */
+        z-index: 100;
+        /* Pastikan z-index lebih rendah dari header */
+        background-color: #fff;
+        /* Latar belakang putih */
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-top: -20px;
+        /* Geser elemen ke atas */
+        /* Tambahkan padding jika perlu */
+      }
+
+      /* Untuk memastikan container juga memiliki latar belakang putih */
+      .container {
+        background-color: #fff;
+        /* Pastikan container juga berwarna putih */
+      }
+
+      /* Untuk memastikan tidak ada celah dari overflow */
+      #brand_kamera_cctv {
+        background-color: #fff;
+        /* Pastikan latar belakang brand juga putih */
+        margin-bottom: 0;
+        /* Menghindari celah di bawah */
+      }
+
+      .hero-image {
+        transition: opacity 0.5s ease-in-out;
+        /* Animasi transisi */
+      }
+    </style>
+
+    <div id="type-camera-section" class="container">
+      <div class="row">
+        <div class="col-12 col-md-6 text-left">
+          <h2 id="headerTitle" class="mb-4 fw-bold">Basic</h2>
+        </div>
+        <div
+          class="col-12 col-md-6 d-flex align-items-center justify-content-end mb-2"
+        >
+          <button
+            class="btn btn-light fw-bold me-2 fs-custom-small btn-group-header"
+            data-id="1"
+            onclick="changeHeader('Basic', this)"
+          >
+            Basic
+          </button>
+          <button
+            class="btn btn-light fw-bold me-2 fs-custom-small btn-group-header"
+            data-id="2"
+            onclick="changeHeader('Audio', this)"
+          >
+            Audio
+          </button>
+          <button
+            class="btn btn-light fw-bold me-2 fs-custom-small btn-group-header"
+            data-id="3"
+            onclick="changeHeader('ColorVu', this)"
+          >
+            ColorVu
+          </button>
+          <button
+            class="btn btn-light fw-bold me-2 fs-custom-small btn-group-header"
+            data-id="4"
+            onclick="changeHeader('IP Camera', this)"
+          >
+            IP Camera
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="content-section"></div>
+
+    <!-- Banner Footer Section -->
+    <section class="py-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 position-relative">
+            <!-- Gambar Banner -->
+            <img
+              src="storage/gambar/landing/banner-footer.png"
+              alt="Banner"
+              class="img-fluid banner-image"
+            />
+
+            <!-- Overlay -->
+            <div class="overlay"></div>
+
+            <!-- Teks di atas gambar -->
+            <div
+              class="position-absolute top-50 start-50 translate-middle text-center text-white px-1 py-md-3 centered-content"
+            >
+              <h3 class="fs-mobile-bannertitle">
+                Rekomendasi Sistem Keamanan Sesuai Kebutuhan Anda
+              </h3>
+              <!-- Teks tambahan di bawah keterangan -->
+              <p class="mt-2 fs-mobile-bannerket px-10">
+                Percayakan instalasi sekuriti sistem kepada kami, dan kami akan
+                memastikan bahwa lingkungan Anda aman dan terlindungi dengan
+                teknologi terbaru dan paling mutakhir.
+              </p>
+              <!-- Tombol Hubungi Kami -->
+
+              <a
+                href="https://wa.me/6281517794388"
+                class="fs-mobile-bannerket btn btn-sm btn-primary mt-2 mt-md-3"
+                >Hubungi Kami</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .hide-scrollbar {
+        overflow-x: auto;
+        /* Aktifkan pengguliran horizontal */
+        white-space: nowrap;
+        /* Cegah elemen turun ke baris baru */
+      }
+
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+        /* Sembunyikan scrollbar di webkit */
+      }
+
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        /* Internet Explorer and Edge */
+        scrollbar-width: none;
+        /* Firefox */
+      }
+
+      /* Aturan untuk konten */
+      #content-section {
+        transition: opacity 0.5s ease-in-out;
+        /* Animasi transisi */
+        opacity: 0;
+        /* Mulai dengan opacity 0 */
+        margin-top: 20px;
+        /* Tambahkan jarak atas */
+      }
+
+      #content-section.visible {
+        opacity: 1;
+        /* Saat konten visible, set opacity ke 1 */
+      }
+
+      /* Aturan untuk link brand */
+      .brand-link {
+        background-color: transparent;
+        /* Aturan default untuk link brand */
+      }
+
+      .brand-link.active {
+        background-color: var(--active-bg);
+        /* Mengubah warna background saat aktif */
+      }
+
+      /* Efek hover untuk tombol */
+      .btn-group-header:hover {
+        opacity: 2;
+        /* Ubah opacity saat hover */
+      }
+
+      .btn-hover-primary:hover {
+        background-color: #0a58ca;
+        /* Contoh untuk blue */
+      }
+
+      .btn-hover-info:hover {
+        background-color: #3dd5f3;
+        /* Contoh untuk info */
+      }
+
+      .btn-hover-warning:hover {
+        background-color: #ffc107;
+        /* Contoh untuk yellow */
+      }
+    </style>
+
+    <script src="template/plugins/jquery/jquery.min.html"></script>
+    <script>
+      let currentBrandId = 1; // Default brand adalah Hikvision dengan ID 1
+      let previousBrand = "Hikvision"; // Default brand
+
+      // Fungsi untuk menampilkan konten berdasarkan brand dan tipe CCTV
+      function showContent(brandId, tipeCctv) {
+        let endpointUrl = "/load-paket-cctv/" + brandId; // Default endpoint
+
+        // Pengecekan untuk brand Ezviz dan Imou
+        if (brandId === 6 || brandId === 7) {
+          endpointUrl = "/load-produk-cctv/" + brandId; // Endpoint khusus untuk Ezviz dan Imou
+          tipeCctv = null; // Tidak perlu tipe kamera
+        }
+
+        $.ajax({
+          url: endpointUrl,
+          type: "GET",
+          data: {
+            tipe_cctv: tipeCctv,
+          },
+          beforeSend: function () {
+            $("#content-section").removeClass("visible");
+            $("#content-section").html('<p class="text-center">Loading...</p>');
+          },
+          success: function (data) {
+            $("#content-section").html(data);
+            $("#content-section").addClass("visible");
+          },
+          error: function (xhr, status, error) {
+            console.error("Error:", error);
+            $("#content-section").html(
+              "<p>Error loading content. Please try again.</p>",
+            );
+          },
+        });
+      }
+
+      // Fungsi untuk mengubah pilihan brand
+      function changeBrandSelection(brandId, brandName, bgClass) {
+        // Kembalikan gambar sebelumnya ke versi normal
+        $("#brand-img-" + currentBrandId).attr(
+          "src",
+          "/storage/gambar/kamera-cctv/brand/" + previousBrand + ".png",
+        );
+
+        $(".brand-link")
+          .removeClass("active")
+          .removeClass("bg-danger bg-primary bg-info bg-light bg-warning");
+        $("#brand-" + brandId)
+          .addClass("active")
+          .addClass(bgClass);
+        $("#brand-img-" + brandId).attr(
+          "src",
+          "/storage/gambar/kamera-cctv/brand/" + brandName + "-active.png",
+        );
+
+        currentBrandId = brandId;
+        previousBrand = brandName;
+
+        // Ganti banner sesuai brand yang dipilih
+        $("#hero-banner").css("opacity", "0"); // Turunkan opasitas ke 0
+
+        setTimeout(function () {
+          $("#hero-banner").attr(
+            "src",
+            "/storage/gambar/kamera-cctv/banner/banner_" +
+              brandName.toLowerCase() +
+              ".png",
+          ); // Ganti gambar
+          $("#hero-banner").css("opacity", "1"); // Kembalikan opasitas ke 1
+        }, 500); // Waktu yang sama dengan durasi transisi CSS
+
+        // Sembunyikan atau tampilkan tipe kamera
+        if (brandId === 6 || brandId === 7) {
+          // Jika Ezviz atau Imou
+          $("#type-camera-section").hide(); // Sembunyikan
+        } else {
+          $("#type-camera-section").show(); // Tampilkan
+          $(".btn-group-header").removeClass(
+            "btn-danger btn-primary btn-info btn-warning btn-light",
+          );
+          $(".btn-group-header").addClass(bgClass.replace("bg-", "btn-"));
+
+          // Update efek hover
+          $(".btn-group-header").each(function () {
+            const colorClass = bgClass.replace("bg-", "btn-hover-");
+            $(this)
+              .removeClass(
+                "btn-hover-danger btn-hover-primary btn-hover-info btn-hover-warning",
+              )
+              .addClass(colorClass);
+          });
+          changeHeader("Basic", document.querySelector('button[data-id="1"]')); // Reset ke default
+        }
+
+        // Panggil fungsi showContent untuk memuat ulang data dengan ID brand baru
+        showContent(brandId);
+      }
+
+      // Menginisialisasi tampilan saat halaman dimuat
+      $(document).ready(function () {
+        // Cek hash di URL
+        const hash = window.location.hash;
+        switch (hash) {
+          case "#ezviz":
+            changeBrandSelection(6, "Ezviz", "bg-light"); // Ganti 6 dengan ID Ezviz Anda
+            showContent(6); // Panggil endpoint untuk Ezviz
+            break;
+          case "#imou":
+            changeBrandSelection(7, "Imou", "bg-warning"); // Ganti 7 dengan ID Imou Anda
+            showContent(7); // Panggil endpoint untuk Imou
+            break;
+          case "#hikvision":
+            changeBrandSelection(1, "Hikvision", "bg-danger"); // Ganti 1 dengan ID Hikvision Anda
+            showContent(1); // Panggil endpoint untuk Hikvision
+            break;
+          case "#dahua":
+            changeBrandSelection(2, "Dahua", "bg-primary"); // Ganti 2 dengan ID Dahua Anda
+            showContent(2); // Panggil endpoint untuk Dahua
+            break;
+          case "#hilook":
+            changeBrandSelection(3, "Hilook", "bg-primary"); // Ganti 3 dengan ID Hilook Anda
+            showContent(3); // Panggil endpoint untuk Hilook
+            break;
+          case "#unv":
+            changeBrandSelection(4, "Unv", "bg-info"); // Ganti 4 dengan ID Unv Anda
+            showContent(4); // Panggil endpoint untuk Unv
+            break;
+          case "#uniarch":
+            changeBrandSelection(5, "Uniarch", "bg-info"); // Ganti 5 dengan ID Uniarch Anda
+            showContent(5); // Panggil endpoint untuk Uniarch
+            break;
+          default:
+            // Jika tidak ada hash, gunakan default
+            changeBrandSelection(currentBrandId, "Hikvision", "bg-danger"); // Default
+            break;
+        }
+      });
+
+      // Fungsi untuk mengganti tipe kamera CCTV
+      function changeHeader(title, button) {
+        document.getElementById("headerTitle").innerText = title; // Update judul
+
+        // Ambil nilai dari data-id tombol yang diklik
+        let tipeCctv = $(button).data("id");
+
+        // Hapus class 'active' dari semua tombol dalam grup
+        $(".btn-group-header")
+          .removeClass(
+            "active btn-danger btn-primary btn-info btn-warning bg-light",
+          )
+          .addClass("btn-light");
+
+        // Ambil warna background dari brand yang aktif
+        const activeBgClass = $("#brand-" + currentBrandId).data("bg");
+
+        // Tambahkan class 'active' dan kelas warna berdasarkan brand pada tombol yang diklik
+        button.classList.add("active", activeBgClass.replace("bg-", "btn-"));
+        button.classList.remove("btn-light");
+
+        // Panggil showContent dengan brandId dan tipeCctv yang baru
+        showContent(currentBrandId, tipeCctv);
+      }
+
+      // Start Basic
+      document.addEventListener("DOMContentLoaded", function () {
+        changeHeader(
+          "Basic",
+          document.querySelector('button[onclick*="Basic"]'),
+        );
+      });
+    </script>
+
+    <!-- Footer Desktop -->
+    <footer class="bg-light text-dark mt-5 d-none d-md-block">
+      <div class="container">
+        <hr class="my-4" />
+
+        <div class="row text-center text-md-start">
+          <!-- Logo -->
+          <div
+            class="col-md-5 col-4 mb-3 d-flex justify-content-center justify-content-md-start"
+            style="padding-right: 0"
+          >
+            <img
+              src="storage\gambar\logo\logo_footer.png"
+              alt="Logo"
+              class="logo-img-footer"
+              style="width: 100%; height: 30px"
+            />
+          </div>
+
+          <!-- Alamat -->
+          <div
+            class="col-md-3 col-3 mb-3 text-md-start justify-content-center text-start"
+            style="margin-left: -15%; margin-right: 5%"
+          >
+            <p class="fw-bold">Head Office Bandung</p>
+            <p>
+              Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat,
+              kab. Bandung
+            </p>
+          </div>
+
+          <!-- Menu -->
+          <div
+            class="col-md-3 col-3 mb-3 d-flex justify-content-center text-start"
+            style=""
+          >
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="beranda.html" class="text-dark text-decoration-none"
+                  >Beranda</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="kamera-cctv.html"
+                  class="text-dark text-decoration-none"
+                  >Kamera CCTV</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="akses-kontrol.html"
+                  class="text-dark text-decoration-none"
+                  >Akses Kontrol</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-dark text-decoration-none">Kontak</a>
+              </li>
+              <li>
+                <a
+                  href="tentang-kami.html"
+                  class="text-dark text-decoration-none"
+                  >Tentang Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Sosial Media -->
+          <div
+            class="col-md-2 col-3 mb-3 d-flex justify-content-center text-start"
+          >
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="https://instagram.com/blessindocahayateknologi"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Instagram
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <a
+                  href="mailto:Blesscctvjakarta@gmail.com"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Blesscctvjakarta@gmail.com
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://wa.me/6281517794388"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                >
+                  +62 81517794388
+                <a
+                  href="https://wa.me/6285111233299"
+                  class="text-dark text-decoration-none"
+              <button class="back-to-top" id="backToTop">↑</button>
+            </ul>
+                  +62 85111233299
+        </div>
+
+        <p class="py-3 text-center text-muted fs-custom-small">
+          &copy; 2026 Anvista. All rights reserved.
+          <C-projection>C-Pro</C-projection>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Footer Mobile -->
+    <footer class="bg-light text-dark mt-3 d-md-none d-block">
+      <div class="container">
+        <!-- Baris Logo, Alamat, Media Sosial -->
+        <div class="row text-center text-md-start pt-3">
+          <!-- Logo -->
+          <div class="col-3 d-flex justify-content-center mb-3">
+            <img
+              src="storage\gambar\logo\logo_footer.png"
+              alt="Logo"
+              class="logo-img-footer fs-mobile-smaller"
+              style="max-width: 100%; height: 25%"
+            />
+          </div>
+
+          <!-- Alamat -->
+          <div
+            class="col-5 justify-content-center text-start fs-mobile-smaller"
+          >
+            <p class="fw-bold fs-mobile-very-smaller">Head Office Bandung</p>
+            <p class="fs-mobile-very-smaller">
+              Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat,
+              kab. Bandung
+            </p>
+          </div>
+
+          <!-- Media Sosial Vertikal -->
+          <div
+            class="col-4 d-flex flex-column align-items-start fs-mobile-very-smaller text-start"
+          >
+            <ul class="list-unstyled p-0 m-0">
+              <li class="mb-2">
+                <a
+                  href="https://instagram.com/anvistasecurity"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Instagram
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <a
+                  href="mailto:anvistasecurity@gmail.com"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  anvistasecurity@gmail.com
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://wa.me/6281517794388"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                >
+                  +6281517794388
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="py-3 text-center text-muted fs-mobile-smaller">
+          &copy; 2026 Anvista. All rights reserved.
+          <C-projection>C-Pro</C-projection>
+        </p>
+
+        <button class="back-to-top" id="backToTop">↑</button>
+      </div>
+    </footer>
+  </body>
+
+  <!-- Bootstrap 5 -->
+  <script src="template_landing/bootstrap-5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- APP JS -->
+  <script src="template_landing/js/app.js"></script>
+
+  <script>
+    // Tampilkan tombol saat scroll ke bawah
+    window.onscroll = function () {
+      const button = document.getElementById("backToTop");
+      if (
+        document.body.scrollTop > 100 ||
+        document.documentElement.scrollTop > 100
+      ) {
+        button.style.display = "block";
+      } else {
+        button.style.display = "none";
+      }
+    };
+
+    // Fungsi untuk kembali ke atas
+    document.getElementById("backToTop").onclick = function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    };
+  </script>
+</html>

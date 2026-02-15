@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dahua - Produk Kamera CCTV</title>
+    <link
+      rel="stylesheet"
+      href="../../template_landing/bootstrap-5.0.2/dist/css/bootstrap.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../../template/plugins/fontawesome-free/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../../template_landing/css/app.css" />
+    <link rel="stylesheet" href="../../template_landing/css/app_mobile.css" />
+    <style>
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 9999;
+        display: none;
+        background: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        transition: opacity 0.3s;
+      }
+      .back-to-top:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header dari index.html -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <!-- Logo -->
+          <a class="navbar-brand" href="../../index.html">
+            <img
+              src="../../storage/gambar/logo/logo_header.png"
+              alt="Logo"
+              class="img-fluid d-block d-md-none"
+              style="height: 20px"
+              id="logoHeaderMobile"
+            />
+            <img
+              src="../../storage/gambar/logo/logo_header.png"
+              alt="Logo"
+              class="img-fluid d-none d-md-block"
+              style="height: 30px"
+              id="logoHeaderDesktop"
+            />
+          </a>
+          <!-- Navbar buttons -->
+          <div class="d-flex ms-auto align-items-center">
+            <!-- Toggle button for mobile view -->
+            <button
+              class="navbar-toggler custom-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <style>
+              .custom-toggler {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.875rem;
+              }
+              .custom-toggler .navbar-toggler-icon {
+                width: 1rem;
+                height: 1rem;
+              }
+            </style>
+            <!-- Button visible only on mobile -->
+            <a
+              id="contact-button"
+              class="btn btn-primary ms-2 d-lg-none"
+              href="https://api.whatsapp.com/send?phone=6285111233299"
+              target="_blank"
+              >Hubungi Kami</a
+            >
+            <script>
+              document
+                .getElementById("contact-button")
+                .addEventListener("click", function (event) {
+                  event.preventDefault();
+                  document.querySelectorAll(".other-link").forEach((link) => {
+                    link.href = "#";
+                  });
+                  window.location.href = this.href;
+                });
+            </script>
+          </div>
+          <!-- Navbar links -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item me-3">
+                <a class="nav-link" href="../../index.html">Beranda</a>
+              </li>
+              <li class="nav-item dropdown me-3">
+                <a
+                  class="nav-link dropdown-toggle active"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  >Kamera CCTV</a
+                >
+                <ul
+                  class="dropdown-menu dropdown-menu-auto-width"
+                  aria-labelledby="navbarDropdown"
+                >
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="hikvision.html">Hikvision</a>
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item active" href="dahua.html">Dahua</a>
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="hilook.html">HiLook</a>
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="ezviz.html">Ezviz</a>
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="imou.html">Imou</a>
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="unv.html">UNV</a>
+                  </li>
+                </ul>
+                <style>
+                  @media (max-width: 768px) {
+                    .dropdown-menu-auto-width {
+                      width: auto !important;
+                      min-width: 0;
+                      padding: 0.25rem 0.5rem;
+                    }
+                    .dropdown-menu-auto-width .dropdown-item {
+                      padding: 0.25rem 0.5rem;
+                    }
+                  }
+                </style>
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="../../akses-kontrol.html"
+                  >Akses Kontrol</a
+                >
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="../../tentang-kami.html"
+                  >Tentang Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Button visible only on larger screens -->
+          <div class="d-none d-lg-flex ms-2">
+            <a
+              class="btn btn-primary"
+              href="https://api.whatsapp.com/send?phone=6285111233299"
+              target="_blank"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container mt-5 mb-5">
+      <h1 class="mb-4">Paket Dahua</h1>
+      <div class="row g-3 g-md-4">
+        <!-- Contoh produk, tambahkan produk sesuai kebutuhan -->
+        <div class="col-6 col-md-4 col-lg-3 mb-3">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="../../storage/gambar/kamera-cctv/foto_produk_cctv/dahua1.png"
+              class="card-img-top img-fluid"
+              alt="2 Channel Dahua"
+              style="object-fit: cover; max-height: 180px"
+            />
+            <div class="card-body p-2 p-md-3">
+              <h5 class="card-title mb-1">2 Channel Dahua</h5>
+              <p class="card-text mb-1">2MP Smart Hybrid Light Fixed Camera</p>
+              <p class="fw-bold text-danger mb-2">IDR. 2.899.000</p>
+              <ul class="mb-2 ps-3">
+                <li>Jasa Pasang &amp; Konfigurasi</li>
+                <li>Garansi Unit 2 Tahun</li>
+                <li>1 DVR 4 Channel</li>
+                <li>2 Camera Indoor / Outdoor 2MP</li>
+                <li>1 Hardisk 500GB</li>
+                <li>30m Coaxial Cable</li>
+                <li>4 Konektor BNC</li>
+                <li>2 Konektor DC</li>
+                <li>Kabel HDMI 1,5 Meter</li>
+                <li>Power Supply 4 Port</li>
+              </ul>
+              <a href="#" class="btn btn-danger w-100"
+                >Order Sekarang <i class="fas fa-shopping-cart"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <!-- Duplikat produk di atas untuk produk lain, ganti data dan gambar sesuai kebutuhan -->
+      </div>
+    </main>
+    <footer class="bg-light text-dark mt-5">
+      <div class="container">
+        <hr class="my-4" />
+        <div class="row text-center text-md-start">
+          <div
+            class="col-md-5 col-4 mb-3 d-flex justify-content-center justify-content-md-start"
+            href="https://wa.me/6285111233299"
+          >
+            <img
+              src="../../storage/gambar/logo/logo_footer.png"
+              alt="Logo"
+              class="logo-img-footer"
+              style="width: 100%; height: 30px"
+            />
+          </div>
+          <div
+            class="col-md-3 col-3 mb-3 text-md-start justify-content-center text-start"
+            style="margin-left: -15%; margin-right: 5%"
+          >
+            <p class="fw-bold">Head Office Bandung</p>
+            <p>
+              Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat,
+              kab. Bandung
+            </p>
+          </div>
+          <div
+            class="col-md-3 col-3 mb-3 d-flex justify-content-center text-start"
+          >
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="../../beranda.html"
+                  class="text-dark text-decoration-none"
+                  >Beranda</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="../../kamera-cctv.html"
+                  class="text-dark text-decoration-none"
+                  >Kamera CCTV</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="../../akses-kontrol.html"
+                  class="text-dark text-decoration-none"
+                  >Akses Kontrol</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-dark text-decoration-none">Kontak</a>
+              </li>
+              <li>
+                <a
+                  href="../../tentang-kami.html"
+                  class="text-dark text-decoration-none"
+                  >Tentang Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div
+            class="col-md-2 col-3 mb-3 d-flex justify-content-center text-start"
+          >
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="https://instagram.com/anvistasecurity"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="mailto:anvistasecurity@gmail.com"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >anvistasecurity@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6281517794388"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  >+6281517794388</a
+                >
+              </li>
+              <button class="back-to-top" id="backToTop">↑</button>
+            </ul>
+          </div>
+        </div>
+        <p class="py-3 text-center text-muted fs-custom-small">
+          &copy; 2026 Anvista. All rights reserved.
+          <C-projection>C-Pro</C-projection>
+        </p>
+      </div>
+    </footer>
+    <script src="../../template_landing/bootstrap-5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../template_landing/js/app.js"></script>
+    <script>
+      // Back to Top
+      const backToTopBtn = document.getElementById("backToTop");
+      if (backToTopBtn) {
+        window.addEventListener("scroll", function () {
+          if (window.scrollY > 200) {
+            backToTopBtn.style.display = "block";
+          } else {
+            backToTopBtn.style.display = "none";
+          }
+        });
+        backToTopBtn.onclick = function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+      }
+    </script>
+  </body>
+</html>

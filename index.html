@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<style>
+    .back-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color:rgb(61, 140, 245);
+        /* Warna tombol */
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 15px;
+        display: none;
+        /* Tersembunyi secara default */
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    .back-to-top:hover {
+        background-color:rgb(61, 140, 245);
+        /* Warna saat hover */
+    }
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anvista Security - Beranda</title>
+
+    <!-- Favicon Icon -->
+    <style>
+        /* Ensure Font Awesome stars are always visible and blue for testimonial */
+        .testimonial-stars .fa-star {
+            color: #2196f3 !important;
+            font-size: 1.7rem;
+            margin-right: 2px;
+        }
+        .testimonial-rating-number {
+            color: #2196f3 !important;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+    </style>
+    <link rel="icon" href="storage/gambar/logo/icon.png">
+
+    <!-- Boostrap 5 -->
+    <link rel="stylesheet" href="template_landing/bootstrap-5.0.2/dist/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="template/plugins/fontawesome-free/css/all.min.css">
+    
+    <link rel="stylesheet" href="template_landing/css/app.css">
+    <link rel="stylesheet" href="template_landing/css/app_mobile.css">
+
+    
+    
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <img src="storage/gambar/logo/logo_header.png" alt="Logo" class="img-fluid d-block d-md-none"
+                        style="height: 20px;" id="logoHeaderMobile">
+                    <img src="storage/gambar/logo/logo_header.png" alt="Logo" class="img-fluid d-none d-md-block"
+                        style="height: 30px;" id="logoHeaderDesktop">
+                </a>
+
+                <!-- Navbar buttons -->
+                <div class="d-flex ms-auto align-items-center">
+
+                    <!-- Toggle button for mobile view -->
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <style>
+                        .custom-toggler {
+                            padding: 0.25rem 0.5rem;
+                            /* Mengurangi padding tombol */
+                            font-size: 0.875rem;
+                            /* Mengurangi ukuran font */
+                        }
+
+                        .custom-toggler .navbar-toggler-icon {
+                            width: 1rem;
+                            /* Mengurangi ukuran ikon */
+                            height: 1rem;
+                        }
+                    </style>
+
+
+                    
+                    <!-- Button visible only on mobile -->
+                    <a id="contact-button" class="btn btn-primary ms-2 d-lg-none"
+                        href="https://api.whatsapp.com/send?phone=+6285111233299" target="_blank">Hubungi Kami</a>
+
+                    <script>
+                        document.getElementById('contact-button').addEventListener('click', function(event) {
+                            // Mencegah perilaku default dari tautan
+                            event.preventDefault();
+
+                            // Hilangkan cache atau tautan lain
+                            // Misalnya, jika ada elemen lain dengan class .other-link
+                            document.querySelectorAll('.other-link').forEach(link => {
+                                link.href = '#'; // Mengubah href menjadi '#'
+                            });
+
+                            // Mengalihkan ke URL yang diinginkan
+                            window.location.href = this.href;
+                        });
+                    </script>
+
+                </div>
+
+                <!-- Navbar links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item me-3"> <!-- Menambahkan jarak dengan kelas me-3 -->
+                            <a class="nav-link active"
+                                href="index.html">Beranda</a>
+                        </li>
+
+                        <li class="nav-item dropdown me-3"> <!-- Menggunakan dropdown untuk sub menu -->
+                            <a class="nav-link dropdown-toggle "
+                                href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Kamera CCTV
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-auto-width" aria-labelledby="navbarDropdown">
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="kamera-cctv/produk/hikvision.html"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'hikvision'; location.reload(); }">
+                                            Hikvision
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="kamera-cctv/produk/dahua.html"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'dahua'; location.reload(); }">
+                                            Dahua
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="kamera-cctv/produk/hilook.html"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'hilook'; location.reload(); }">
+                                            HiLook
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="kamera-cctv/produk/ezviz.html"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'ezviz'; location.reload(); }">
+                                            Ezviz
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="kamera-cctv/produk/imou.html"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'imou'; location.reload(); }">
+                                            Imou
+                                        </a>
+                                    </li>
+                                                                    <li class="mb-2">
+                                        <a class="dropdown-item"
+                                            href="kamera-cctv/produk/unv.html"
+                                            onclick="if (window.location.pathname === '/kamera-cctv') { window.location.hash = 'unv'; location.reload(); }">
+                                            UNV
+                                        </a>
+                                    </li>
+                                                            </ul>
+
+                            <style>
+                                @media (max-width: 768px) {
+                                    .dropdown-menu-auto-width {
+                                        width: auto !important;
+                                        /* Atur lebar dropdown sesuai konten */
+                                        min-width: 0;
+                                        /* Pastikan lebar minimum 0 */
+                                        padding: 0.25rem 0.5rem;
+                                        /* Kurangi padding untuk memperkecil ukuran */
+                                    }
+
+                                    .dropdown-menu-auto-width .dropdown-item {
+                                        padding: 0.25rem 0.5rem;
+                                        /* Kurangi padding item dropdown */
+                                    }
+                                }
+                            </style>
+
+                        </li>
+
+
+                        <li class="nav-item me-3"> <!-- Menambahkan jarak dengan kelas me-3 -->
+                            <a class="nav-link "
+                                href="akses-kontrol.html">Akses Kontrol</a>
+                        </li>
+                        <li class="nav-item me-3"> <!-- Menambahkan jarak dengan kelas me-3 -->
+                            <a class="nav-link "
+                                href="tentang-kami.html">Tentang Kami</a>
+                        </li>
+                    </ul>
+
+
+                </div>
+
+                <!-- Button visible only on larger screens -->
+                <div class="d-none d-lg-flex ms-2">
+
+                    <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=6285111233299"
+                        target="_blank">Hubungi Kami</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<!-- Hero Image with Text Overlay -->
+     <section class="mb-4 position-relative">
+         <div class="hero-slider">
+             <img src="storage/gambar/landing/hero1.png" alt="Hero Image 1" class="hero-image">
+             <img src="storage/gambar/landing/hero2.png" alt="Hero Image 2" class="hero-image">
+             <img src="storage/gambar/landing/hero3.png" alt="Hero Image 3" class="hero-image">
+             <img src="storage/gambar/landing/hero4.png" alt="Hero Image 4" class="hero-image">
+             <img src="storage/gambar/landing/hero5.png" alt="Hero Image 5" class="hero-image">
+             <img src="storage/gambar/landing/hero6.png" alt="Hero Image 6" class="hero-image">
+             <img src="storage/gambar/landing/hero7.png" alt="Hero Image 7" class="hero-image">
+         </div>
+     </section>
+
+     <!-- Brand Logos Section -->
+     
+
+     <!-- Brand Logos Section PC -->
+     <section class="py-3">
+         <div class="container">
+
+             <!-- Row of Transparent Brand Logos with spacing -->
+             <div class="row justify-content-center">
+                                      <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="kamera-cctv/index.html#hikvision" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/hikvision.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                             <!-- Menggunakan height: 100px agar ukuran gambar seragam -->
+                         </a>
+                     </div>
+                    <!-- <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="kamera-cctv/index.html#dahua" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/dahua.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                         </a>
+                    </div> -->
+                                      <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="kamera-cctv/index.html#hilook" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/hilook.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                             <!-- Menggunakan height: 100px agar ukuran gambar seragam -->
+                         </a>
+                     </div>
+                                      <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="kamera-cctv/index.html#ezviz" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/ezviz.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                             <!-- Menggunakan height: 100px agar ukuran gambar seragam -->
+                         </a>
+                     </div>
+                                      <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="kamera-cctv/index.html#imou" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/imou.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                             <!-- Menggunakan height: 100px agar ukuran gambar seragam -->
+                         </a>
+                     </div>
+                                      <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="kamera-cctv/index.html#unv" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/unv.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                             <!-- Menggunakan height: 100px agar ukuran gambar seragam -->
+                         </a>
+                     </div>
+                                                       <div class="col-3 col-md-3 text-center mb-3 mt-3">
+                         <a href="akses-kontrol/index.html" rel="noopener noreferrer">
+                             <img src="storage/gambar/landing/brand/zkteco.png"
+                                 alt="Brand Logo" class="img-fluid brand-logo"
+                                 style="max-width: 100%; height: 80%; object-fit: contain;">
+                             <!-- Menggunakan height: 100px agar ukuran gambar seragam -->
+                         </a>
+                     </div>
+                              </div>
+
+
+
+
+
+         </div>
+     </section>
+
+
+     <!-- Brand Logos Section Mobile -->
+     
+<!-- Layanan Kami Section PC -->
+<section class="py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6 text-left">
+                <h2 class="mb-4 fw-bold">Layanan Kami</h2>
+                <p class="mb-5 fs-custom-small">Dengan pengalaman bertahun-tahun dalam
+                    industri ini, kami menjamin
+                    pemasangan yang profesional dan hasil yang memuaskan untuk menjaga aset Anda.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-6 col-md-3 mb-4 d-flex align-items-stretch"> <!-- Menggunakan col-6 pada mobile -->
+                <div class="p-4 bg-white border rounded shadow-sm text-center card-hover">
+                    <div class="img-container mb-3">
+                        <img src="storage/gambar/landing/layanan/cctv.png" alt="Instalasi Kamera Pengawasan"
+                            class="img-fluid">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <p class="fw-bold fs-custom-small fs-mobile-very-medium">Instalasi Kamera Pengawasan</p>
+                    <p class="fs-custom-small fs-mobile-very-smaller">Dengan pengalaman bertahun-tahun
+                        dalam industri ini,
+                        kami menjamin
+                        pemasangan yang profesional dan hasil yang memuaskan untuk menjaga aset Anda.</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+                <div class="p-4 bg-white border rounded shadow-sm text-center card-hover">
+                    <div class="img-container mb-3">
+                        <img src="storage/gambar/landing/layanan/fingerprint.png" alt="Instalasi Akses Kontrol"
+                            class="img-fluid">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <p class="fw-bold fs-custom-small fs-mobile-very-medium">Instalasi Akses Kontrol</p>
+                    <p class="fs-custom-small fs-mobile-very-smaller">Mencakup pemasangan sistem keamanan pintu dan
+                        pengaturan terkait untuk
+                        memastikan hanya orang yang berwenang yang dapat masuk ke area tertentu.</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+                <div class="p-4 bg-white border rounded shadow-sm text-center card-hover">
+                    <div class="img-container mb-3">
+                        <img src="storage/gambar/landing/layanan/alarm.png" alt="Instalasi Alarm Keamanan"
+                            class="img-fluid">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <p class="fw-bold fs-custom-small fs-mobile-very-medium">Instalasi Alarm Keamanan</p>
+                    <p class="fs-custom-small fs-mobile-very-smaller">Layanan ini mencakup pemasangan sistem alarm
+                        keamanan
+                        yang terhubung ke
+                        sistem pemantauan untuk memberikan peringatan awal jika terjadi insiden keamanan.</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+                <div class="p-4 bg-white border rounded shadow-sm text-center card-hover">
+                    <div class="img-container mb-3">
+                        <img src="storage/gambar/landing/layanan/tools.png" alt="Maintenance" class="img-fluid">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <p class="fw-bold fs-custom-small fs-mobile-very-medium">Maintenance</p>
+                    <p class="fs-custom-small fs-mobile-very-smaller">Layanan ini mencakup perawatan rutin dan perbaikan
+                        jika
+                        diperlukan untuk
+                        memastikan bahwa sistem keamanan berfungsi dengan baik sepanjang waktu.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- Kamera CCTV Section -->
+<section class="py-3">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-12 col-md-6 text-left">
+                <h2 class="mb-4 fw-bold">Paket Kamera Analog & IP Camera</h2>
+                
+            </div>
+            <div class="col-12 col-md-6 d-flex align-items-center justify-content-end">
+                <button class="btn btn-sm btn-primary fw-bold mb-2 btn-hover-primary"
+                    onclick="location.href='kamera-cctv.html'">Paket Lainnya, Klik Disini</button>
+            </div>
+        </div>
+
+        <!-- Daftar Paket -->
+        <div class="row d-flex d-md-flex-nowrap overflow-auto overflow-md-auto" id="product-row-paket">
+                            
+                <div class="col-6 col-md-6 col-lg-3 mt-2">
+                    <div class="card">
+                        <img src="storage/gambar/kamera-cctv/foto_kamera_cctv/dahua_basic_2_2e345acb188bf3e9f01b.png"
+                            class="card-img-top img-fluid img-load" alt="Descriptive Alt Text"
+                            onload="this.style.opacity='1'">
+                        <div class="card-body text-center">
+                            <a href="https://api.whatsapp.com/send?phone=6285111233299&amp;text=Halo+Bless+CCTV+saya+mau+pesan+2+Channel+Dahua+Basic"
+                                class="btn btn-outline-primary w-100 fw-bold fs-custom-small fs-mobile-smaller"
+                                target="_blank">
+                                Order Sekarang <span class="fas fa-shopping-cart"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                            
+                <div class="col-6 col-md-6 col-lg-3 mt-2">
+                    <div class="card">
+                        <img src="storage/gambar/kamera-cctv/foto_kamera_cctv/hilook_audio_4_1aa96af9b329ebac8bae.jpg"
+                            class="card-img-top img-fluid img-load" alt="Descriptive Alt Text"
+                            onload="this.style.opacity='1'">
+                        <div class="card-body text-center">
+                            <a href="https://api.whatsapp.com/send?phone=6285111233299&amp;text=Halo+Bless+CCTV+saya+mau+pesan+4+Channel+HiLook+Audio"
+                                class="btn btn-outline-primary w-100 fw-bold fs-custom-small fs-mobile-smaller"
+                                target="_blank">
+                                Order Sekarang <span class="fas fa-shopping-cart"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                            
+                <div class="col-6 col-md-6 col-lg-3 mt-2">
+                    <div class="card">
+                        <img src="storage/gambar/kamera-cctv/foto_kamera_cctv/hikvision_ip-camera_16_4abd7499c308fded4360.jpg"
+                            class="card-img-top img-fluid img-load" alt="Descriptive Alt Text"
+                            onload="this.style.opacity='1'">
+                        <div class="card-body text-center">
+                            <a href="https://api.whatsapp.com/send?phone=6285111233299&amp;text=Halo+Bless+CCTV+saya+mau+pesan+16+Channel+Hikvision+IP+Camera"
+                                class="btn btn-outline-primary w-100 fw-bold fs-custom-small fs-mobile-smaller"
+                                target="_blank">
+                                Order Sekarang <span class="fas fa-shopping-cart"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3 mt-2">
+                    <div class="card">
+                        <img src="storage/gambar/kamera-cctv/foto_kamera_cctv/unv_colorvu_8_53e3d801dfcee85a6bea.jpg"
+                            class="card-img-top img-fluid img-load" alt="Descriptive Alt Text"
+                            onload="this.style.opacity='1'">
+                        <div class="card-body text-center">
+                            <a href="https://api.whatsapp.com/send?phone=6285111233299&amp;text=Halo+Bless+CCTV+saya+mau+pesan+16+Channel+Hikvision+IP+Camera"
+                                class="btn btn-outline-primary w-100 fw-bold fs-custom-small fs-mobile-smaller"
+                                target="_blank">
+                                Order Sekarang <span class="fas fa-shopping-cart"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+    </div>
+</section>
+<!-- Kamera CCTV Section -->
+<section class="py-3">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-12 col-md-6 text-left">
+                <h2 class="mb-4 fw-bold">Kamera CCTV WiFi</h2>
+                <p class="mb-5 fs-custom-small">
+                    Kamera ini memungkinkan pengguna untuk memantau area yang dipilih secara langsung melalui
+                    perangkat yang terhubung ke jaringan yang sama, seperti
+                    smartphone, tablet, atau komputer.</p>
+            </div>
+            <div class="col-12 col-md-6 d-flex align-items-center justify-content-end">
+                <button class="btn btn-sm btn-primary fw-bold mb-2 btn-hover-primary"
+                    onclick="location.href='kamera-cctv.html#ezviz'">Produk Lainnya, Klik Disini</button>
+            </div>
+        </div>
+
+        <!-- Daftar Produk -->
+        <div class="row" id="product-row-cctv">
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                            <img src="storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_ezviz_c6n-1080p_c22215fd859cdd6f0125.jpg"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-height: 100%; max-width: 100%;">
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">C6N</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.065.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                            2MP 1080P Smart Pan &amp; Tilt Indoor Wifi Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="kamera-cctv/detail-cctv/AGCrdUiySAJGCOe.html"
+                                class="btn btn-sm btn-light text-start mt-2 btn-hover-danger align-self-start">Lihat
+                                Detail</a>
+                            <img src="storage/gambar/landing/brand/ezviz.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                            <img src="storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_ezviz_h8c-2mp_3c78e7526d33de315b75.jpg"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-height: 100%; max-width: 100%;">
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">H8C</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.699.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                            2MP 1080P 1080P Smart Wifi Pan &amp; Tilt Outdoor Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="kamera-cctv/detail-cctv/rjCDvqALglmRPqCdU.html"
+                                class="btn btn-sm btn-light text-start mt-2 btn-hover-danger align-self-start">Lihat
+                                Detail</a>
+                            <img src="storage/gambar/landing/brand/ezviz.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                            <img src="storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_ranger-al-series_df6b1419874ab02740ae.png"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-height: 100%; max-width: 100%;">
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Ranger A1</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.329.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                            3MP 2K Smart Wifi Pan &amp; Tilt Indoor Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="kamera-cctv/detail-cctv/etskzoLJUqvhbVpR.html"
+                                class="btn btn-sm btn-light text-start mt-2 btn-hover-danger align-self-start">Lihat
+                                Detail</a>
+                            <img src="storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                    <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                        <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                            <img src="storage/gambar/kamera-cctv/foto_produk_cctv/Gambar_1_imou_cruiser-sc_cb03adc78e6ac11233a5.png"
+                                alt="Deskripsi Gambar" class="img-fluid" style="max-height: 100%; max-width: 100%;">
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                        <p class="text-start fw-bold mb-0 fs-mobile-medium">Cruiser SC</p>
+                        <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                            Rp. 1.879.000</p>
+                    </div>
+                    <div class="d-flex flex-column flex-grow-1">
+                        <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                            5MP 3K Smart Home Pan &amp; Tilt Outdoor Wifi Camera
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <a href="kamera-cctv/detail-cctv/SjIBBuNzCWkaBJzuVJm.html"
+                                class="btn btn-sm btn-light text-start mt-2 btn-hover-danger align-self-start">Lihat
+                                Detail</a>
+                            <img src="storage/gambar/landing/brand/imou.png"
+                                alt="Logo" class="img-fluid img-responsive-mobile-paket">
+                        </div>
+                    </div>
+                </div>
+                    </div>
+
+
+    </div>
+
+    </div>
+</section>
+<!-- Akses Kontrol Section -->
+ <section class="py-3">
+     <div class="container">
+
+         <div class="row">
+             <div class="col-12 col-md-6 text-left">
+                 <h2 class="mb-4 fw-bold">Akses Kontrol</h2>
+                 <p class="mb-5 fs-custom-small">
+                     Kontrol Akses adalah sistem yang digunakan untuk mengatur dan membatasi
+                     akses fisik atau logis ke suatu area, fasilitas, atau informasi.</p>
+             </div>
+             <div class="col-12 col-md-6 d-flex align-items-center justify-content-end">
+                 <a class="btn btn-sm btn-primary fw-bold mb-2 btn-hover-primary"
+                     href="akses-kontrol.html#cover-akses-kontrol">Produk
+                     Lainnya, Klik Disini</a>
+             </div>
+         </div>
+
+
+         <div class="row" id="product-row-akses-kontrol">
+
+                              <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                         <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                             <a href="akses-kontrol/detail-akseskontrol/hGQAfaETsgPXnST.html">
+                                 <img src="storage/gambar/akses-kontrol/produk/zkteco_lh3000_84b20261ca583aa7fb77.png"
+                                     alt="Deskripsi Gambar" class="img-fluid"
+                                     style="max-width: 100%; height: 200px; object-fit: cover;">
+                             </a>
+                         </div>
+                     </div>
+                     <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                         <p class="text-start fw-bold mb-0 fs-mobile-medium">LH3000</p>
+                         <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                             Rp. 1.886.000</p>
+                     </div>
+                     <div class="d-flex flex-column flex-grow-1">
+                         <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                             Hotel Lock
+                                                      </p>
+                         <div class="d-flex align-items-center mt-auto">
+                             <a href="akses-kontrol/detail-akseskontrol/hGQAfaETsgPXnST.html"
+                                 class="btn btn-sm btn-light text-start btn-hover-danger me-2 fs-mobile-smaller">
+                                 Lihat Detail
+                             </a>
+                             <img src="storage/gambar/landing/brand/zkteco.png"
+                                 alt="Logo" class="ms-auto img-fluid img-responsive-mobile-paket">
+                         </div>
+                     </div>
+                 </div>
+                              <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                         <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                             <a href="akses-kontrol/detail-akseskontrol/EKoDlJUwfNcbliIG.html">
+                                 <img src="storage/gambar/akses-kontrol/produk/zkteco_sf300_10a21e3eefba74c76520.png"
+                                     alt="Deskripsi Gambar" class="img-fluid"
+                                     style="max-width: 100%; height: 200px; object-fit: cover;">
+                             </a>
+                         </div>
+                     </div>
+                     <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                         <p class="text-start fw-bold mb-0 fs-mobile-medium">SF300</p>
+                         <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                             Rp. 2.779.000</p>
+                     </div>
+                     <div class="d-flex flex-column flex-grow-1">
+                         <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                             Time Attendance
+                                                              & Access Control
+                                                      </p>
+                         <div class="d-flex align-items-center mt-auto">
+                             <a href="akses-kontrol/detail-akseskontrol/EKoDlJUwfNcbliIG.html"
+                                 class="btn btn-sm btn-light text-start btn-hover-danger me-2 fs-mobile-smaller">
+                                 Lihat Detail
+                             </a>
+                             <img src="storage/gambar/landing/brand/zkteco.png"
+                                 alt="Logo" class="ms-auto img-fluid img-responsive-mobile-paket">
+                         </div>
+                     </div>
+                 </div>
+                              <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                         <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                             <a href="akses-kontrol/detail-akseskontrol/wsAvjYdsEtqxYRAcVQ.html">
+                                 <img src="storage/gambar/akses-kontrol/produk/zkteco_mb460_85448b0d5ee51c435e75.png"
+                                     alt="Deskripsi Gambar" class="img-fluid"
+                                     style="max-width: 100%; height: 200px; object-fit: cover;">
+                             </a>
+                         </div>
+                     </div>
+                     <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                         <p class="text-start fw-bold mb-0 fs-mobile-medium">MB460</p>
+                         <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                             Rp. 3.557.000</p>
+                     </div>
+                     <div class="d-flex flex-column flex-grow-1">
+                         <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                             Time Attendance
+                                                              & Access Control
+                                                      </p>
+                         <div class="d-flex align-items-center mt-auto">
+                             <a href="akses-kontrol/detail-akseskontrol/wsAvjYdsEtqxYRAcVQ.html"
+                                 class="btn btn-sm btn-light text-start btn-hover-danger me-2 fs-mobile-smaller">
+                                 Lihat Detail
+                             </a>
+                             <img src="storage/gambar/landing/brand/zkteco.png"
+                                 alt="Logo" class="ms-auto img-fluid img-responsive-mobile-paket">
+                         </div>
+                     </div>
+                 </div>
+                              <div class="col-6 col-sm-6 col-md-3 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm">
+                         <div class="d-flex justify-content-center align-items-center mt-5 mb-5" style="height: 150px;">
+                             <a href="akses-kontrol/detail-akseskontrol/rKNsZvNbfGfpnEOkF.html">
+                                 <img src="storage/gambar/akses-kontrol/produk/zkteco_tl400b_43f551afb216cd9e6d14.png"
+                                     alt="Deskripsi Gambar" class="img-fluid"
+                                     style="max-width: 100%; height: 200px; object-fit: cover;">
+                             </a>
+                         </div>
+                     </div>
+                     <div class="d-flex justify-content-between align-items-center mt-2 flex-mobile">
+                         <p class="text-start fw-bold mb-0 fs-mobile-medium">TL400B</p>
+                         <p class="text-start fw-bold mb-0 ms-auto fs-mobile-medium">
+                             Rp. 4.992.000</p>
+                     </div>
+                     <div class="d-flex flex-column flex-grow-1">
+                         <p class="text-muted mt-2 fs-custom-small fs-mobile-smaller mb-auto" style="min-height: 50px;">
+                             Smart Lock
+                                                      </p>
+                         <div class="d-flex align-items-center mt-auto">
+                             <a href="akses-kontrol/detail-akseskontrol/rKNsZvNbfGfpnEOkF.html"
+                                 class="btn btn-sm btn-light text-start btn-hover-danger me-2 fs-mobile-smaller">
+                                 Lihat Detail
+                             </a>
+                             <img src="storage/gambar/landing/brand/zkteco.png"
+                                 alt="Logo" class="ms-auto img-fluid img-responsive-mobile-paket">
+                         </div>
+                     </div>
+                 </div>
+             
+             <!-- Ulangi blok di atas untuk setiap produk -->
+         </div>
+
+     </div>
+ </section>
+<!-- Informasi Section -->
+  <section class="py-3">
+      <div class="container">
+
+          <div class="row">
+              <div class="col-12 text-center">
+                  <h2 class="mb-4 fw-bold">Kenapa Harus Pasang Sistem Keamanan</h2>
+              </div>
+
+              <div class="row mt-5">
+                  <div class="col-8 col-md-6 d-flex flex-column justify-content-center">
+                      <h2 class="mb-4 fw-bold fs-mobile-high">Keamanan</h2>
+                      <p class="mb-5 fs-mobile-medium">
+                          Kamera pengawas dapat membantu meningkatkan
+                          keamanan sebuah tempat atau properti dengan merekam aktivitas yang terjadi di sekitarnya.
+                          Hal
+                          ini dapat membantu
+                          mencegah tindakan kejahatan seperti perampokan,
+                          vandalisme, atau pencurian.
+                      </p>
+                  </div>
+                  <div class="col-4 col-md-6 d-flex justify-content-center align-items-center">
+                      <img src="storage/gambar/landing/informasi/image1.png" alt="Deskripsi Gambar" class="img-fluid">
+                  </div>
+              </div>
+
+              <div class="row mt-5 d-md-flex">
+                  <div class="col-4 col-md-6 d-flex justify-content-center align-items-center">
+                      <img src="storage/gambar/landing/informasi/image2.png" alt="Deskripsi Gambar" class="img-fluid">
+                  </div>
+                  <div class="col-8 col-md-6 d-flex flex-column justify-content-center">
+                      <h2 class="mb-4 fw-bold fs-mobile-high">Monitoring</h2>
+                      <p class="mb-5 fs-mobile-medium">
+                          Kamera pengawas dapat digunakan untuk memantau
+                          aktivitas yang terjadi di suatu tempat, seperti kantor atau rumah. Hal ini dapat membantu
+                          memastikan bahwa
+                          karyawan atau anggota keluarga mematuhi aturan dan tidak melakukan tindakan yang tidak
+                          diinginkan.
+                      </p>
+                  </div>
+              </div>
+
+              <div class="row mt-5">
+                  <div class="col-8 col-md-6 d-flex flex-column justify-content-center">
+                      <h2 class="mb-4 fw-bold fs-mobile-high">Sebagai Bukti</h2>
+                      <p class="mb-5 fs-mobile-small">
+                          Jika terjadi tindakan kriminal atau pelanggaran lainnya, rekaman dari kamera pengawas dapat
+                          digunakan sebagai bukti untuk membantu proses penyelidikan dan penegakan hukum.
+                      </p>
+                  </div>
+                  <div class="col-4 col-md-6 d-flex justify-content-center align-items-center">
+                      <img src="storage/gambar/landing/informasi/image3.png" alt="Deskripsi Gambar" class="img-fluid">
+                  </div>
+              </div>
+
+          </div>
+
+      </div>
+  </section>
+<!-- Testimoni Kustomer Section -->
+ <section class="py-3">
+     <div class="container">
+
+         <div class="row">
+             <div class="col-12 col-md-12 text-center">
+                 <h2 class="mb-4 fw-bold">Testimoni Kustomer</h2>
+             </div>
+         </div>
+
+
+         <div class="row flex-nowrap overflow-auto" id="testimoni-row">
+
+                              <div class="col-12 col-sm-12 col-md-6 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm position-relative h-100">
+                         <!-- Menambahkan h-100 -->
+                         <div class="d-flex">
+                             <div class="d-flex align-items-center">
+                        <span class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </span>
+                        <span class="testimonial-rating-number">5</span>
+                             </div>
+                         </div>
+
+                         <div class="mt-2 flex-grow-1"> <!-- Menambahkan flex-grow-1 untuk mengisi ruang -->
+                             <p class="mb-0 fs-custom-small fs-mobile-smaller">
+                                 Kami sangat terkesan dengan kecepatan dan ketelitian tim instalasi. Semua perangkat dipasang dengan baik, dan pengelolaan absensi kami kini lebih sederhana. Terima kasih atas kerja yang luar biasa!
+                             </p>
+                         </div>
+                         <div class="d-flex align-items-center mt-2">
+                             <img src="storage/gambar/landing/kustomer/hendra-wijaya_9fa9a64bbafbe88a4d15.png"
+                                 class="img-fluid rounded me-2" alt="User Photo" style="width: 50px; height: 50px;">
+                             <div>
+                                 <p class="mb-0 fs-mobile-medium">Hendra Wijaya</p>
+                                 <p class="mb-0 text-muted fs-mobile-smaller">Vice President PT. Teknologi Cerdas</p>
+                             </div>
+                         </div>
+                         <i class="fas fa-quote-right text-muted"
+                             style="font-size: 3rem; position: absolute; bottom: 10px; right: 10px;"></i>
+                     </div>
+                 </div>
+                              <div class="col-12 col-sm-12 col-md-6 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm position-relative h-100">
+                         <!-- Menambahkan h-100 -->
+                         <div class="d-flex">
+                             <div class="d-flex align-items-center">
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                  <h4 class="mb-0 ms-2 fw-bold">5</h4>
+                             </div>
+                         </div>
+
+                         <div class="mt-2 flex-grow-1"> <!-- Menambahkan flex-grow-1 untuk mengisi ruang -->
+                             <p class="mb-0 fs-custom-small fs-mobile-smaller">
+                                 Kami sangat puas dengan tim instalasi yang bekerja cepat dan profesional. Semua perangkat CCTV sudah terpasang dengan baik, sehingga keamanan perusahaan kami semakin terjaga. Terima kasih atas layanan yang luar biasa!
+                             </p>
+                         </div>
+                         <div class="d-flex align-items-center mt-2">
+                             <img src="storage/gambar/landing/kustomer/agus-santosa_b6c3f62eb9032aa7f806.png"
+                                 class="img-fluid rounded me-2" alt="User Photo" style="width: 50px; height: 50px;">
+                             <div>
+                                 <p class="mb-0 fs-mobile-medium">Agus Santosa</p>
+                                 <p class="mb-0 text-muted fs-mobile-smaller">IT Manager PT. Dinamika Teknologi</p>
+                             </div>
+                         </div>
+                         <i class="fas fa-quote-right text-muted"
+                             style="font-size: 3rem; position: absolute; bottom: 10px; right: 10px;"></i>
+                     </div>
+                 </div>
+                              <div class="col-12 col-sm-12 col-md-6 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm position-relative h-100">
+                         <!-- Menambahkan h-100 -->
+                         <div class="d-flex">
+                             <div class="d-flex align-items-center">
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                  <h4 class="mb-0 ms-2 fw-bold">5</h4>
+                             </div>
+                         </div>
+
+                         <div class="mt-2 flex-grow-1"> <!-- Menambahkan flex-grow-1 untuk mengisi ruang -->
+                             <p class="mb-0 fs-custom-small fs-mobile-smaller">
+                                 Tim instalasi yang luar biasa! Mereka berhasil menyiapkan sistem CCTV kami dalam waktu yang sangat singkat, membuat pengawasan menjadi lebih efektif. Terima kasih atas layanan yang memuaskan!
+                             </p>
+                         </div>
+                         <div class="d-flex align-items-center mt-2">
+                             <img src="storage/gambar/landing/kustomer/fira-rahmawati_ca19ba00bbf991d7d90b.png"
+                                 class="img-fluid rounded me-2" alt="User Photo" style="width: 50px; height: 50px;">
+                             <div>
+                                 <p class="mb-0 fs-mobile-medium">Fira Rahmawati</p>
+                                 <p class="mb-0 text-muted fs-mobile-smaller">Business Development Manager PT. Solusi Utama</p>
+                             </div>
+                         </div>
+                         <i class="fas fa-quote-right text-muted"
+                             style="font-size: 3rem; position: absolute; bottom: 10px; right: 10px;"></i>
+                     </div>
+                 </div>
+                              <div class="col-12 col-sm-12 col-md-6 mb-4 no-select">
+                     <div class="d-flex flex-column p-3 bg-white border rounded shadow-sm position-relative h-100">
+                         <!-- Menambahkan h-100 -->
+                         <div class="d-flex">
+                             <div class="d-flex align-items-center">
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                      <h4 class="mb-0">
+                                         <i
+                                             class="fas fa-star text-warning"></i>
+                                     </h4>
+                                                                  <h4 class="mb-0 ms-2 fw-bold">5</h4>
+                             </div>
+                         </div>
+
+                         <div class="mt-2 flex-grow-1"> <!-- Menambahkan flex-grow-1 untuk mengisi ruang -->
+                             <p class="mb-0 fs-custom-small fs-mobile-smaller">
+                                 Layanan instalasi yang kami terima sangat memuaskan. Tim ini bekerja cepat dan hasilnya sangat baik, sehingga sistem CCTV kami berfungsi dengan optimal. Terima kasih banyak!
+                             </p>
+                         </div>
+                         <div class="d-flex align-items-center mt-2">
+                             <img src="storage/gambar/landing/kustomer/intan-permatasari_15ef7e59ff7098ba3a20.png"
+                                 class="img-fluid rounded me-2" alt="User Photo" style="width: 50px; height: 50px;">
+                             <div>
+                                 <p class="mb-0 fs-mobile-medium">Intan Permatasari</p>
+                                 <p class="mb-0 text-muted fs-mobile-smaller">Head of Human Resources PT. Karya Abadi</p>
+                             </div>
+                         </div>
+                         <i class="fas fa-quote-right text-muted"
+                             style="font-size: 3rem; position: absolute; bottom: 10px; right: 10px;"></i>
+                     </div>
+                 </div>
+             
+         </div>
+
+     </div>
+ </section>
+<!-- Client Logos Section -->
+<section class="py-5">
+    <div class="container text-center">
+        <h2 class="mb-4 fw-bold">Klien Terbaik Kami</h2>
+
+        <!-- Gambar untuk Desktop -->
+        <img src="storage/gambar/landing/desktop_client.png" alt="Brand Logo Desktop"
+            class="img-fluid d-none d-md-inline" />
+
+        <!-- Gambar untuk Mobile -->
+        <img src="storage/gambar/landing/mobile_client.png" alt="Brand Logo Mobile"
+            class="img-fluid d-inline d-md-none" />
+    </div>
+</section>
+<!-- Banner Footer Section -->
+<section class="py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 position-relative">
+                <!-- Gambar Banner -->
+                <img src="storage/gambar/landing/banner-footer.png" alt="Banner" class="img-fluid banner-image">
+
+                <!-- Overlay -->
+                <div class="overlay"></div>
+
+                <!-- Teks di atas gambar -->
+                <div
+                    class="position-absolute top-50 start-50 translate-middle text-center text-white px-1 py-md-3 centered-content">
+                    <h3 class="fs-mobile-bannertitle">Rekomendasi Sistem Keamanan Sesuai Kebutuhan Anda</h3>
+                    <!-- Teks tambahan di bawah keterangan -->
+                    <p class="mt-2 fs-mobile-bannerket px-10">Percayakan instalasi sekuriti sistem kepada kami, dan kami
+                        akan memastikan bahwa lingkungan Anda aman dan terlindungi dengan teknologi terbaru dan paling
+                        mutakhir.</p>
+                    <!-- Tombol Hubungi Kami -->
+
+                    
+                    <a href="https://wa.me/6281517794388"
+                        class="fs-mobile-bannerket btn btn-sm btn-primary mt-2 mt-md-3">Hubungi
+                        Kami</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Footer Desktop -->
+<footer class="bg-light text-dark mt-5 d-none d-md-block">
+    <div class="container">
+        <hr class="my-4">
+
+        <div class="row text-center text-md-start">
+            <!-- Logo -->
+            <div class="col-md-5 col-4 mb-3 d-flex justify-content-center justify-content-md-start"
+                style="padding-right: 0;">
+                <img src="storage\gambar\logo\logo_footer.png" alt="Logo" class="logo-img-footer"
+                    style="width: 100%; height: 30px;">
+            </div>
+
+            <!-- Alamat -->
+            <div class="col-md-3 col-3 mb-3 text-md-start justify-content-center text-start"
+                style="margin-left: -15%; margin-right: 5%;">
+                <p class="fw-bold">Head Office Bandung</p>
+                <p>Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat, kab. Bandung</p>
+            </div>
+
+            <!-- Menu -->
+            <div class="col-md-3 col-3 mb-3 d-flex justify-content-center text-start" style="">
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="beranda.html" class="text-dark text-decoration-none">Beranda</a></li>
+                    <li class="mb-2"><a href="kamera-cctv.html" class="text-dark text-decoration-none">Kamera
+                            CCTV</a></li>
+                    <li class="mb-2"><a href="akses-kontrol.html" class="text-dark text-decoration-none">Akses
+                            Kontrol</a></li>
+                    <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Kontak</a></li>
+                    <li><a href="tentang-kami.html" class="text-dark text-decoration-none">Tentang Kami</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Sosial Media -->
+            <div class="col-md-2 col-3 mb-3 d-flex justify-content-center text-start">
+                <ul class="list-unstyled">
+
+                    <li class="mb-2">
+                        <a href="https://instagram.com/blessindocahayateknologi" class="text-dark text-decoration-none"
+                            target="_blank" rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="mailto:Blesscctvjakarta@gmail.com" class="text-dark text-decoration-none" target="_blank"
+                            rel="noopener noreferrer">
+                            Blesscctvjakarta@gmail.com
+                        </a>
+                    </li>
+
+                    
+                    <li>
+                        <a href="https://wa.me/081517794388" class="text-dark text-decoration-none"
+                            target="_blank">
+                            +62 81517794388
+                        </a>
+                    </li>
+
+                    <button class="back-to-top" id="backToTop">↑</button>
+
+                </ul>
+            </div>
+
+        </div>
+
+        <p class="py-3 text-center text-muted fs-custom-small">&copy; 2026 Anvista.
+            All rights reserved. <C-projection>C-Pro</C-projection></p>
+    </div>
+</footer>
+
+<!-- Footer Mobile -->
+<footer class="bg-light text-dark mt-3 d-md-none d-block">
+    <div class="container">
+
+        <!-- Baris Logo, Alamat, Media Sosial -->
+        <div class="row text-center text-md-start pt-3">
+            <!-- Logo -->
+            <div class="col-3 d-flex justify-content-center mb-3">
+                <img src="storage\gambar\logo\logo_footer.png" alt="Logo" class="logo-img-footer fs-mobile-smaller"
+                    style="max-width: 100%; height: 25%;">
+            </div>
+
+            <!-- Alamat -->
+            <div class="col-5 justify-content-center text-start fs-mobile-smaller">
+                <p class="fw-bold fs-mobile-very-smaller">Head Office Bandung</p>
+                <p class="fs-mobile-very-smaller">Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat, kab. Bandung</p>
+            </div>
+
+            <!-- Media Sosial Vertikal -->
+            <div class="col-4 d-flex flex-column align-items-start fs-mobile-very-smaller text-start">
+                <ul class="list-unstyled p-0 m-0">
+
+                    <li class="mb-2">
+                        <a href="https://instagram.com/anvistasecurity" class="text-dark text-decoration-none"
+                            target="_blank" rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="mailto:anvistasecurity@gmail.com" class="text-dark text-decoration-none" target="_blank"
+                            rel="noopener noreferrer">
+                            anvistasecurity@gmail.com
+                        </a>
+                    </li>
+
+                    
+                    <li>
+                        <a href="https://wa.me/6281517794388" class="text-dark text-decoration-none"
+                            target="_blank">
+                            +6281517794388
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+
+        <p class="py-3 text-center text-muted fs-mobile-smaller">&copy; 2026 Anvista. All rights reserved. <C-projection>C-Pro</C-projection></p>
+
+        <button class="back-to-top" id="backToTop">↑</button>
+
+    </div>
+</footer>
+
+</body>
+
+<!-- Bootstrap 5 -->
+<script src="template_landing/bootstrap-5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- APP JS -->
+<script src="template_landing/js/app.js"></script>
+
+<script>
+    // Tampilkan tombol saat scroll ke bawah
+    window.onscroll = function() {
+        const button = document.getElementById('backToTop');
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            button.style.display = "block";
+        } else {
+            button.style.display = "none";
+        }
+    };
+
+    // Fungsi untuk kembali ke atas
+    document.getElementById('backToTop').onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    };
+</script>
+
+</html>

@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Attendance - Akses Kontrol</title>
+    <link rel="icon" href="../../storage/gambar/logo/icon.png" />
+    <link
+      rel="stylesheet"
+      href="../../template_landing/bootstrap-5.0.2/dist/css/bootstrap.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../../template/plugins/fontawesome-free/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../../template_landing/css/app.css" />
+    <link rel="stylesheet" href="../../template_landing/css/app_mobile.css" />
+    <style>
+      .produk-img {
+        max-height: 250px;
+        object-fit: contain;
+        margin-bottom: 1rem;
+      }
+      .brand-logo {
+        height: 32px;
+        margin-top: 0.5rem;
+      }
+      .produk-card {
+        min-height: 100%;
+      }
+      .produk-title {
+        font-size: 1.2rem;
+        font-weight: bold;
+      }
+      .produk-price {
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: #c8231b;
+      }
+      .produk-detail-btn {
+        margin-top: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header dari index.html -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <a class="navbar-brand" href="../../index.html">
+            <img
+              src="../../storage/gambar/logo/logo_header.png"
+              alt="Logo"
+              class="img-fluid d-block d-md-none"
+              style="height: 20px"
+              id="logoHeaderMobile"
+            />
+            <img
+              src="../../storage/gambar/logo/logo_header.png"
+              alt="Logo"
+              class="img-fluid d-none d-md-block"
+              style="height: 30px"
+              id="logoHeaderDesktop"
+            />
+          </a>
+          <div class="d-flex ms-auto align-items-center">
+            <button
+              class="navbar-toggler custom-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <style>
+              .custom-toggler {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.875rem;
+              }
+              .custom-toggler .navbar-toggler-icon {
+                width: 1rem;
+                height: 1rem;
+              }
+            </style>
+            <a
+              id="contact-button"
+              class="btn btn-primary ms-2 d-lg-none"
+              href="https://api.whatsapp.com/send?phone=6281517794388"
+              target="_blank"
+              >Hubungi Kami</a
+            >
+            <script>
+              document
+                .getElementById("contact-button")
+                .addEventListener("click", function (event) {
+                  event.preventDefault();
+                  document.querySelectorAll(".other-link").forEach((link) => {
+                    link.href = "#";
+                  });
+                  window.location.href = this.href;
+                });
+            </script>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item me-3">
+                <a class="nav-link" href="../../index.html">Beranda</a>
+              </li>
+              <li class="nav-item dropdown me-3">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="navbarDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  >Kamera CCTV</a
+                >
+                <ul
+                  class="dropdown-menu dropdown-menu-auto-width"
+                  aria-labelledby="navbarDropdown"
+                >
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="../../kamera-cctv.html#hikvision"
+                      >Hikvision</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="../../kamera-cctv.html#dahua"
+                      >Dahua</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      class="dropdown-item"
+                      href="../../kamera-cctv.html#hilook"
+                      >HiLook</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="../../kamera-cctv.html#ezviz"
+                      >Ezviz</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="../../kamera-cctv.html#imou"
+                      >Imou</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a class="dropdown-item" href="../../kamera-cctv.html#unv"
+                      >UNV</a
+                    >
+                  </li>
+                </ul>
+                <style>
+                  @media (max-width: 768px) {
+                    .dropdown-menu-auto-width {
+                      width: auto !important;
+                      min-width: 0;
+                      padding: 0.25rem 0.5rem;
+                    }
+                    .dropdown-menu-auto-width .dropdown-item {
+                      padding: 0.25rem 0.5rem;
+                    }
+                  }
+                </style>
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="../../akses-kontrol.html"
+                  >Akses Kontrol</a
+                >
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="../../tentang-kami.html"
+                  >Tentang Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="d-none d-lg-flex ms-2">
+            <a
+              class="btn btn-primary"
+              href="https://api.whatsapp.com/send?phone=6281517794388"
+              target="_blank"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="container mt-4 mb-5">
+      <div class="d-flex align-items-center mb-4">
+        <a href="../index.html" class="btn btn-light me-3"
+          ><i class="fas fa-arrow-left"></i
+        ></a>
+        <h1 class="mb-0">Time Attendance</h1>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-6 mb-4">
+          <div class="card produk-card text-center p-3 h-100">
+            <img
+              src="../../storage/gambar/akses-kontrol/produk/MB20.png"
+              alt="MB20"
+              class="produk-img mx-auto"
+            />
+            <div class="produk-title">MB20</div>
+            <div class="produk-price">Rp. 2.900.000</div>
+            <div>Time Attendance</div>
+            <a href="#" class="btn btn-outline-primary w-75 produk-detail-btn"
+              >Lihat Detail</a
+            >
+            <img
+              src="../../storage/gambar/landing/brand/zkteco.png"
+              alt="ZKTeco"
+              class="brand-logo mx-auto d-block"
+            />
+          </div>
+        </div>
+        <div class="col-12 col-md-6 mb-4">
+          <div class="card produk-card text-center p-3 h-100">
+            <img
+              src="../../storage/gambar/akses-kontrol/produk/SF300.png"
+              alt="SF300"
+              class="produk-img mx-auto"
+            />
+            <div class="produk-title">SF300</div>
+            <div class="produk-price">Rp. 3.100.000</div>
+            <div>Time Attendance</div>
+            <a href="#" class="btn btn-outline-primary w-75 produk-detail-btn"
+              >Lihat Detail</a
+            >
+            <img
+              src="../../storage/gambar/landing/brand/zkteco.png"
+              alt="ZKTeco"
+              class="brand-logo mx-auto d-block"
+            />
+          </div>
+        </div>
+        <div class="col-12 col-md-6 mb-4">
+          <div class="card produk-card text-center p-3 h-100">
+            <img
+              src="../../storage/gambar/akses-kontrol/produk/MB460.png"
+              alt="MB460"
+              class="produk-img mx-auto"
+            />
+            <div class="produk-title">MB460</div>
+            <div class="produk-price">Rp. 2.900.000</div>
+            <div>Time Attendance</div>
+            <a href="#" class="btn btn-outline-primary w-75 produk-detail-btn"
+              >Lihat Detail</a
+            >
+            <img
+              src="../../storage/gambar/landing/brand/zkteco.png"
+              alt="ZKTeco"
+              class="brand-logo mx-auto d-block"
+            />
+          </div>
+        </div>
+        <div class="col-12 col-md-6 mb-4">
+          <div class="card produk-card text-center p-3 h-100">
+            <img
+              src="../../storage/gambar/akses-kontrol/produk/DS-KIT8003MF.png"
+              alt="DS-KIT8003MF"
+              class="produk-img mx-auto"
+            />
+            <div class="produk-title">DS-KIT8003MF</div>
+            <div class="produk-price">Rp. 3.100.000</div>
+            <div>Time Attendance</div>
+            <a href="#" class="btn btn-outline-primary w-75 produk-detail-btn"
+              >Lihat Detail</a
+            >
+            <img
+              src="../../storage/gambar/landing/brand/zkteco.png"
+              alt="ZKTeco"
+              class="brand-logo mx-auto d-block"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer Desktop -->
+    <footer class="bg-light text-dark mt-5 d-none d-md-block">
+      <div class="container">
+        <hr class="my-4" />
+        <div class="row text-center text-md-start">
+          <div
+            class="col-md-5 col-4 mb-3 d-flex justify-content-center justify-content-md-start"
+            style="padding-right: 0"
+          >
+            <img
+              src="../../storage/gambar/logo/logo_footer.png"
+              alt="Logo"
+              class="logo-img-footer"
+              style="width: 100%; height: 30px"
+            />
+          </div>
+          <div
+            class="col-md-3 col-3 mb-3 text-md-start justify-content-center text-start"
+            style="margin-left: -15%; margin-right: 5%"
+          >
+            <p class="fw-bold">Head Office Bandung</p>
+            <p>
+              Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat,
+              kab. Bandung
+            </p>
+          </div>
+          <div
+            class="col-md-3 col-3 mb-3 d-flex justify-content-center text-start"
+          >
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="../../beranda.html"
+                  class="text-dark text-decoration-none"
+                  >Beranda</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="../../kamera-cctv.html"
+                  class="text-dark text-decoration-none"
+                  >Kamera CCTV</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="../../akses-kontrol.html"
+                  class="text-dark text-decoration-none"
+                  >Akses Kontrol</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="text-dark text-decoration-none">Kontak</a>
+              </li>
+              <li>
+                <a
+                  href="../../tentang-kami.html"
+                  class="text-dark text-decoration-none"
+                  >Tentang Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div
+            class="col-md-2 col-3 mb-3 d-flex justify-content-center text-start"
+          >
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="https://instagram.com/blessindocahayateknologi"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="mailto:Blesscctvjakarta@gmail.com"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Blesscctvjakarta@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/081517794388"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  >+62 851-1123-3299</a
+                >
+              </li>
+              <button class="back-to-top" id="backToTop">↑</button>
+            </ul>
+          </div>
+        </div>
+        <p class="py-3 text-center text-muted fs-custom-small">
+          &copy; 2026 Anvista. All rights reserved.
+          <C-projection>C-Pro</C-projection>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Footer Mobile -->
+    <footer class="bg-light text-dark mt-3 d-md-none d-block">
+      <div class="container">
+        <div class="row text-center text-md-start pt-3">
+          <div class="col-3 d-flex justify-content-center mb-3">
+            <img
+              src="../../storage/gambar/logo/logo_footer.png"
+              alt="Logo"
+              class="logo-img-footer fs-mobile-smaller"
+              style="max-width: 100%; height: 25%"
+            />
+          </div>
+          <div
+            class="col-5 justify-content-center text-start fs-mobile-smaller"
+          >
+            <p class="fw-bold fs-mobile-very-smaller">Head Office Bandung</p>
+            <p class="fs-mobile-very-smaller">
+              Jl. Gading tutuka residence blok J5 no 15, cangkuang, ciluncat,
+              kab. Bandung
+            </p>
+          </div>
+          <div
+            class="col-4 d-flex flex-column align-items-start fs-mobile-very-smaller text-start"
+          >
+            <ul class="list-unstyled p-0 m-0">
+              <li class="mb-2">
+                <a
+                  href="https://instagram.com/anvistasecurity"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="mailto:anvistasecurity@gmail.com"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >anvistasecurity@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6281517794388"
+                  class="text-dark text-decoration-none"
+                  target="_blank"
+                  >+62 851-1123-3299</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="py-3 text-center text-muted fs-mobile-smaller">
+          &copy; 2026 Anvista. All rights reserved.
+          <C-projection>C-Pro</C-projection>
+        </p>
+        <button class="back-to-top" id="backToTop">↑</button>
+      </div>
+    </footer>
+    <script src="../../template_landing/bootstrap-5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../template_landing/js/app.js"></script>
+  </body>
+</html>
